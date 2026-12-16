@@ -1,0 +1,18 @@
+IssueKey,ProjectKey,Title,Severity,Status,RaisedDate,ResolvedDate
+ISS-001,PRJ-001,Supplier confirmed late delivery of conveyor modules,High,Open,2026-11-27,
+ISS-002,PRJ-001,Drawings out of date after layout change,Medium,Resolved,2026-10-08,2026-11-03
+ISS-003,PRJ-006,Packaging line output below design speed,Critical,Open,2026-10-30,
+ISS-004,PRJ-006,Permit for building work delayed,Medium,Resolved,2026-02-25,2026-03-18
+ISS-005,PRJ-006,Test data from pilot site incomplete,Low,In Progress,2026-05-29,
+ISS-006,PRJ-002,Cut-over test caused 4 h production stop,High,Resolved,2026-09-28,2026-11-06
+ISS-007,PRJ-010,Budget forecast not updated by cost owner,Low,In Progress,2026-09-12,
+ISS-008,PRJ-011,Commissioning engineer on sick leave,Medium,In Progress,2026-11-17,
+ISS-009,PRJ-014,Budget forecast not updated by cost owner,Low,Resolved,2026-08-30,2026-09-07
+ISS-010,PRJ-012,Commissioning engineer on sick leave,Medium,In Progress,2026-10-29,
+ISS-011,PRJ-022,Drawings out of date after layout change,Medium,Open,2026-10-27,
+ISS-012,PRJ-005,Budget forecast not updated by cost owner,Low,Resolved,2026-10-09,2026-11-03
+ISS-013,PRJ-008,Test data from pilot site incomplete,Low,Resolved,2025-09-25,2025-10-25
+ISS-014,PRJ-015,Commissioning engineer on sick leave,Medium,Resolved,2025-08-25,2025-09-22
+ISS-015,PRJ-003,Cut-over test caused 4 h production stop,High,Open,2026-10-24,
+ISS-016,PRJ-016,Budget forecast not updated by cost owner,Low,Resolved,2026-07-13,2026-08-04
+ISS-017,PRJ-021,Drawings out of date after layout change,Medium,Resolved,2026-08-05,2026-08-13

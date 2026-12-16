@@ -1,0 +1,242 @@
+EquipmentKey,SiteKey,EquipmentType,Area,Status,Manufacturer,DesignCapacityPerHour,CapacityUnit,Cavities,CycleTimeS
+NMC-IMM-01,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,3840,elements/h,16,15.0
+NMC-IMM-02,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,3000,elements/h,8,9.6
+NMC-IMM-03,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,1846,elements/h,8,15.6
+NMC-IMM-04,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,2014,elements/h,8,14.3
+NMC-IMM-05,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,6330,elements/h,16,9.1
+NMC-IMM-06,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,1171,elements/h,4,12.3
+NMC-IMM-07,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2087,elements/h,8,13.8
+NMC-IMM-08,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,1834,elements/h,8,15.7
+NMC-IMM-09,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,4966,elements/h,16,11.6
+NMC-IMM-10,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2014,elements/h,8,14.3
+NMC-IMM-11,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,3032,elements/h,8,9.5
+NMC-IMM-12,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,2215,elements/h,8,13.0
+NMC-IMM-13,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,2939,elements/h,8,9.8
+NMC-IMM-14,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,941,elements/h,4,15.3
+NMC-IMM-15,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2286,elements/h,8,12.6
+NMC-IMM-16,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2102,elements/h,8,13.7
+NMC-IMM-17,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,1959,elements/h,8,14.7
+NMC-IMM-18,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2526,elements/h,8,11.4
+NMC-IMM-19,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,3130,elements/h,8,9.2
+NMC-IMM-20,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,2483,elements/h,8,11.6
+NMC-IMM-21,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,1043,elements/h,4,13.8
+NMC-IMM-22,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,1811,elements/h,8,15.9
+NMC-IMM-23,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,1946,elements/h,8,14.8
+NMC-IMM-24,NMC,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,4800,elements/h,16,12.0
+NMC-CNV-01,NMC,Conveyor System,Material transport,Operational,Halden Storage Technology,120,boxes/h,,
+NMC-CNV-02,NMC,Conveyor System,Material transport,Operational,Orvik Moulding Machinery,100,boxes/h,,
+NMC-CNV-03,NMC,Conveyor System,Material transport,Operational,Orvik Moulding Machinery,100,boxes/h,,
+NMC-CNV-04,NMC,Conveyor System,Material transport,Operational,Seravo Vision Systems,100,boxes/h,,
+NMC-SRT-01,NMC,Sorting System,Sorting,Operational,Orvik Moulding Machinery,130,boxes/h,,
+NMC-ASRS-01,NMC,Automated Storage and Retrieval System,Warehouse,Operational,Orvik Moulding Machinery,200,boxes/h,,
+NMC-AGV-01,NMC,AGV System,Material transport,Operational,Orvik Moulding Machinery,40,boxes/h,,
+NMC-PKG-01,NMC,Packaging Line,Packaging,Operational,Kestrel Conveyor Systems,80,boxes/h,,
+NMC-PKG-02,NMC,Packaging Line,Packaging,Operational,Lumen Robotics,80,boxes/h,,
+NMC-PKG-03,NMC,Packaging Line,Packaging,Operational,Lumen Robotics,70,boxes/h,,
+NMC-QIS-01,NMC,Quality Inspection System,Quality,Operational,Brannholt Automation,,,,
+NMC-QIS-02,NMC,Quality Inspection System,Quality,Operational,Halden Storage Technology,,,,
+NMC-BUF-01,NMC,Material Buffer,Buffer storage,Operational,Orvik Moulding Machinery,80,boxes (capacity),,
+NMC-BUF-02,NMC,Material Buffer,Buffer storage,Operational,Talvik Packaging Solutions,80,boxes (capacity),,
+NMC-CMD-01,NMC,Central Material Distribution System,Raw material,Operational,Brannholt Automation,12,t/h,,
+CEM-IMM-01,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,3064,elements/h,8,9.4
+CEM-IMM-02,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,954,elements/h,4,15.1
+CEM-IMM-03,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,5486,elements/h,16,10.5
+CEM-IMM-04,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,1371,elements/h,4,10.5
+CEM-IMM-05,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,1870,elements/h,8,15.4
+CEM-IMM-06,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2000,elements/h,8,14.4
+CEM-IMM-07,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2571,elements/h,8,11.2
+CEM-IMM-08,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,986,elements/h,4,14.6
+CEM-IMM-09,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2571,elements/h,8,11.2
+CEM-IMM-10,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,3165,elements/h,8,9.1
+CEM-IMM-11,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,2717,elements/h,8,10.6
+CEM-IMM-12,CEM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2667,elements/h,8,10.8
+CEM-IMM-13,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Seravo Vision Systems,2400,elements/h,8,12.0
+CEM-IMM-14,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Orvik Moulding Machinery,2400,elements/h,8,12.0
+CEM-IMM-15,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-16,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Orvik Moulding Machinery,2400,elements/h,8,12.0
+CEM-IMM-17,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Orvik Moulding Machinery,2400,elements/h,8,12.0
+CEM-IMM-18,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Seravo Vision Systems,2400,elements/h,8,12.0
+CEM-IMM-19,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-20,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-21,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-22,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Halden Storage Technology,2400,elements/h,8,12.0
+CEM-IMM-23,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Lumen Robotics,2400,elements/h,8,12.0
+CEM-IMM-24,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Seravo Vision Systems,2400,elements/h,8,12.0
+CEM-IMM-25,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-26,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Lumen Robotics,2400,elements/h,8,12.0
+CEM-IMM-27,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-28,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Brannholt Automation,2400,elements/h,8,12.0
+CEM-IMM-29,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Orvik Moulding Machinery,2400,elements/h,8,12.0
+CEM-IMM-30,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-31,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Seravo Vision Systems,2400,elements/h,8,12.0
+CEM-IMM-32,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Halden Storage Technology,2400,elements/h,8,12.0
+CEM-IMM-33,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-34,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-35,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-36,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-37,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-38,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-39,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Seravo Vision Systems,2400,elements/h,8,12.0
+CEM-IMM-40,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Brannholt Automation,2400,elements/h,8,12.0
+CEM-IMM-41,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Orvik Moulding Machinery,2400,elements/h,8,12.0
+CEM-IMM-42,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-43,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Halden Storage Technology,2400,elements/h,8,12.0
+CEM-IMM-44,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Seravo Vision Systems,2400,elements/h,8,12.0
+CEM-IMM-45,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Orvik Moulding Machinery,2400,elements/h,8,12.0
+CEM-IMM-46,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-47,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Halden Storage Technology,2400,elements/h,8,12.0
+CEM-IMM-48,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-49,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Kestrel Conveyor Systems,2400,elements/h,8,12.0
+CEM-IMM-50,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Lumen Robotics,2400,elements/h,8,12.0
+CEM-IMM-51,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-52,CEM,Injection Moulding Machine,Moulding Hall 2,Operational,Brannholt Automation,2400,elements/h,8,12.0
+CEM-IMM-53,CEM,Injection Moulding Machine,Moulding Hall 2,Under Installation,Brannholt Automation,2400,elements/h,8,12.0
+CEM-IMM-54,CEM,Injection Moulding Machine,Moulding Hall 2,Under Installation,Talvik Packaging Solutions,2400,elements/h,8,12.0
+CEM-IMM-55,CEM,Injection Moulding Machine,Moulding Hall 2,Under Installation,Seravo Vision Systems,2400,elements/h,8,12.0
+CEM-IMM-56,CEM,Injection Moulding Machine,Moulding Hall 2,Under Installation,Halden Storage Technology,2400,elements/h,8,12.0
+CEM-CNV-01,CEM,Conveyor System,Material transport,Operational,Orvik Moulding Machinery,100,boxes/h,,
+CEM-CNV-02,CEM,Conveyor System,Moulding Hall 2 to sorting,Operational,Lumen Robotics,110,boxes/h,,
+CEM-CNV-03,CEM,Conveyor System,Material transport,Operational,Halden Storage Technology,140,boxes/h,,
+CEM-CNV-04,CEM,Conveyor System,Material transport,Operational,Halden Storage Technology,140,boxes/h,,
+CEM-CNV-05,CEM,Conveyor System,Material transport,Operational,Seravo Vision Systems,100,boxes/h,,
+CEM-SRT-01,CEM,Sorting System,Sorting,Operational,Seravo Vision Systems,150,boxes/h,,
+CEM-SRT-02,CEM,Sorting System,Sorting (Hall 2),Operational,Kestrel Conveyor Systems,150,boxes/h,,
+CEM-AGV-01,CEM,AGV System,Material transport,Operational,Lumen Robotics,40,boxes/h,,
+CEM-PKG-01,CEM,Packaging Line,Packaging,Operational,Lumen Robotics,60,boxes/h,,
+CEM-PKG-02,CEM,Packaging Line,Packaging,Operational,Orvik Moulding Machinery,60,boxes/h,,
+CEM-PKG-03,CEM,Packaging Line,Packaging,Operational,Lumen Robotics,80,boxes/h,,
+CEM-PKG-04,CEM,Packaging Line,Packaging,Operational,Lumen Robotics,80,boxes/h,,
+CEM-QIS-01,CEM,Quality Inspection System,Quality,Operational,Kestrel Conveyor Systems,,,,
+CEM-QIS-02,CEM,Quality Inspection System,Quality,Operational,Kestrel Conveyor Systems,,,,
+CEM-BUF-01,CEM,Material Buffer,Buffer storage,Operational,Seravo Vision Systems,160,boxes (capacity),,
+CEM-BUF-02,CEM,Material Buffer,Hall 2 outbound buffer,Operational,Lumen Robotics,120,boxes (capacity),,
+CEM-BUF-03,CEM,Material Buffer,Buffer storage,Operational,Seravo Vision Systems,160,boxes (capacity),,
+CEM-CMD-01,CEM,Central Material Distribution System,Raw material,Operational,Lumen Robotics,12,t/h,,
+NAM-IMM-01,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,5938,elements/h,16,9.7
+NAM-IMM-02,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,2939,elements/h,8,9.8
+NAM-IMM-03,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,4923,elements/h,16,11.7
+NAM-IMM-04,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,1933,elements/h,8,14.9
+NAM-IMM-05,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,1870,elements/h,8,15.4
+NAM-IMM-06,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,1346,elements/h,4,10.7
+NAM-IMM-07,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,2286,elements/h,8,12.6
+NAM-IMM-08,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2400,elements/h,8,12.0
+NAM-IMM-09,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,2233,elements/h,8,12.9
+NAM-IMM-10,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,1933,elements/h,8,14.9
+NAM-IMM-11,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2880,elements/h,8,10.0
+NAM-IMM-12,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2420,elements/h,8,11.9
+NAM-IMM-13,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2824,elements/h,8,10.2
+NAM-IMM-14,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,3130,elements/h,8,9.2
+NAM-IMM-15,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2215,elements/h,8,13.0
+NAM-IMM-16,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,5878,elements/h,16,9.8
+NAM-IMM-17,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2250,elements/h,8,12.8
+NAM-IMM-18,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,2595,elements/h,8,11.1
+NAM-IMM-19,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,1190,elements/h,4,12.1
+NAM-IMM-20,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,1959,elements/h,8,14.7
+NAM-IMM-21,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2824,elements/h,8,10.2
+NAM-IMM-22,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,1108,elements/h,4,13.0
+NAM-IMM-23,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,1811,elements/h,8,15.9
+NAM-IMM-24,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,3623,elements/h,16,15.9
+NAM-IMM-25,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,906,elements/h,4,15.9
+NAM-IMM-26,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,2057,elements/h,8,14.0
+NAM-IMM-27,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2880,elements/h,8,10.0
+NAM-IMM-28,NAM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,3032,elements/h,8,9.5
+NAM-CNV-01,NAM,Conveyor System,Material transport,Operational,Lumen Robotics,120,boxes/h,,
+NAM-CNV-02,NAM,Conveyor System,Material transport,Operational,Brannholt Automation,140,boxes/h,,
+NAM-CNV-03,NAM,Conveyor System,Material transport,Operational,Seravo Vision Systems,120,boxes/h,,
+NAM-CNV-04,NAM,Conveyor System,Material transport,Operational,Orvik Moulding Machinery,120,boxes/h,,
+NAM-SRT-01,NAM,Sorting System,Sorting,Operational,Brannholt Automation,150,boxes/h,,
+NAM-ASRS-01,NAM,Automated Storage and Retrieval System,Warehouse,Operational,Halden Storage Technology,200,boxes/h,,
+NAM-PKG-01,NAM,Packaging Line,Packaging,Unplanned Downtime,Halden Storage Technology,70,boxes/h,,
+NAM-PKG-02,NAM,Packaging Line,Packaging,Operational,Seravo Vision Systems,70,boxes/h,,
+NAM-PKG-03,NAM,Packaging Line,Packaging,Operational,Seravo Vision Systems,80,boxes/h,,
+NAM-QIS-01,NAM,Quality Inspection System,Quality,Operational,Orvik Moulding Machinery,,,,
+NAM-QIS-02,NAM,Quality Inspection System,Quality,Operational,Seravo Vision Systems,,,,
+NAM-BUF-01,NAM,Material Buffer,Buffer storage,Operational,Seravo Vision Systems,80,boxes (capacity),,
+NAM-BUF-02,NAM,Material Buffer,Buffer storage,Operational,Kestrel Conveyor Systems,80,boxes (capacity),,
+NAM-CMD-01,NAM,Central Material Distribution System,Raw material,Operational,Talvik Packaging Solutions,12,t/h,,
+APM-IMM-01,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2341,elements/h,8,12.3
+APM-IMM-02,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,1485,elements/h,4,9.7
+APM-IMM-03,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,2133,elements/h,8,13.5
+APM-IMM-04,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,1083,elements/h,4,13.3
+APM-IMM-05,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2149,elements/h,8,13.4
+APM-IMM-06,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,1920,elements/h,8,15.0
+APM-IMM-07,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,4085,elements/h,16,14.1
+APM-IMM-08,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2642,elements/h,8,10.9
+APM-IMM-09,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,4114,elements/h,16,14.0
+APM-IMM-10,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2769,elements/h,8,10.4
+APM-IMM-11,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,993,elements/h,4,14.5
+APM-IMM-12,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2304,elements/h,8,12.5
+APM-IMM-13,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2909,elements/h,8,9.9
+APM-IMM-14,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,2014,elements/h,8,14.3
+APM-IMM-15,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,1333,elements/h,4,10.8
+APM-IMM-16,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,5236,elements/h,16,11.0
+APM-IMM-17,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,1067,elements/h,4,13.5
+APM-IMM-18,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,1143,elements/h,4,12.6
+APM-IMM-19,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2462,elements/h,8,11.7
+APM-IMM-20,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,3064,elements/h,8,9.4
+APM-IMM-21,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,4331,elements/h,16,13.3
+APM-IMM-22,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,2939,elements/h,8,9.8
+APM-IMM-23,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,1834,elements/h,8,15.7
+APM-IMM-24,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,2043,elements/h,8,14.1
+APM-IMM-25,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2642,elements/h,8,10.9
+APM-IMM-26,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,1152,elements/h,4,12.5
+APM-IMM-27,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,2483,elements/h,8,11.6
+APM-IMM-28,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,1358,elements/h,4,10.6
+APM-IMM-29,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,1171,elements/h,4,12.3
+APM-IMM-30,APM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,3945,elements/h,16,14.6
+APM-CNV-01,APM,Conveyor System,Material transport,Operational,Orvik Moulding Machinery,120,boxes/h,,
+APM-CNV-02,APM,Conveyor System,Material transport,Operational,Talvik Packaging Solutions,140,boxes/h,,
+APM-CNV-03,APM,Conveyor System,Material transport,Operational,Halden Storage Technology,120,boxes/h,,
+APM-CNV-04,APM,Conveyor System,Material transport,Operational,Halden Storage Technology,100,boxes/h,,
+APM-SRT-01,APM,Sorting System,Sorting,Operational,Orvik Moulding Machinery,130,boxes/h,,
+APM-AMR-01,APM,AMR System,Material transport,Operational,Talvik Packaging Solutions,35,boxes/h,,
+APM-PKG-01,APM,Packaging Line,Packaging,Operational,Lumen Robotics,80,boxes/h,,
+APM-PKG-02,APM,Packaging Line,Packaging,Operational,Kestrel Conveyor Systems,80,boxes/h,,
+APM-PKG-03,APM,Packaging Line,Packaging,Operational,Brannholt Automation,70,boxes/h,,
+APM-QIS-01,APM,Quality Inspection System,Quality,Operational,Kestrel Conveyor Systems,,,,
+APM-BUF-01,APM,Material Buffer,Buffer storage,Operational,Brannholt Automation,120,boxes (capacity),,
+APM-BUF-02,APM,Material Buffer,Buffer storage,Operational,Lumen Robotics,80,boxes (capacity),,
+APM-CMD-01,APM,Central Material Distribution System,Raw material,Operational,Seravo Vision Systems,12,t/h,,
+WEM-IMM-01,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,1920,elements/h,8,15.0
+WEM-IMM-02,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,2361,elements/h,8,12.2
+WEM-IMM-03,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,5878,elements/h,16,9.8
+WEM-IMM-04,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,2441,elements/h,8,11.8
+WEM-IMM-05,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2361,elements/h,8,12.2
+WEM-IMM-06,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,1946,elements/h,8,14.8
+WEM-IMM-07,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,1029,elements/h,4,14.0
+WEM-IMM-08,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2667,elements/h,8,10.8
+WEM-IMM-09,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,4056,elements/h,16,14.2
+WEM-IMM-10,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,2909,elements/h,8,9.9
+WEM-IMM-11,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2769,elements/h,8,10.4
+WEM-IMM-12,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Brannholt Automation,1099,elements/h,4,13.1
+WEM-IMM-13,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,1385,elements/h,4,10.4
+WEM-IMM-14,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2909,elements/h,8,9.9
+WEM-IMM-15,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Kestrel Conveyor Systems,1946,elements/h,8,14.8
+WEM-IMM-16,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,2824,elements/h,8,10.2
+WEM-IMM-17,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,1895,elements/h,8,15.2
+WEM-IMM-18,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2133,elements/h,8,13.5
+WEM-IMM-19,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Lumen Robotics,1500,elements/h,4,9.6
+WEM-IMM-20,WEM,Injection Moulding Machine,Moulding Hall 1,Operational,Orvik Moulding Machinery,5383,elements/h,16,10.7
+WEM-CNV-01,WEM,Conveyor System,Material transport,Operational,Lumen Robotics,120,boxes/h,,
+WEM-CNV-02,WEM,Conveyor System,Material transport,Operational,Brannholt Automation,120,boxes/h,,
+WEM-CNV-03,WEM,Conveyor System,Material transport,Planned Maintenance,Kestrel Conveyor Systems,100,boxes/h,,
+WEM-SRT-01,WEM,Sorting System,Sorting,Operational,Halden Storage Technology,130,boxes/h,,
+WEM-AMR-01,WEM,AMR System,Material transport,Operational,Orvik Moulding Machinery,35,boxes/h,,
+WEM-ROB-01,WEM,Industrial Robot,Packaging,Operational,Halden Storage Technology,,,,
+WEM-ROB-02,WEM,Industrial Robot,Packaging,Operational,Brannholt Automation,,,,
+WEM-ROB-03,WEM,Industrial Robot,Packaging,Operational,Orvik Moulding Machinery,,,,
+WEM-ROB-04,WEM,Industrial Robot,Packaging,Operational,Halden Storage Technology,,,,
+WEM-PKG-01,WEM,Packaging Line,Packaging,Operational,Brannholt Automation,80,boxes/h,,
+WEM-PKG-02,WEM,Packaging Line,Packaging,Operational,Orvik Moulding Machinery,60,boxes/h,,
+WEM-QIS-01,WEM,Quality Inspection System,Quality,Operational,Kestrel Conveyor Systems,,,,
+WEM-BUF-01,WEM,Material Buffer,Buffer storage,Operational,Orvik Moulding Machinery,120,boxes (capacity),,
+WEM-BUF-02,WEM,Material Buffer,Buffer storage,Operational,Talvik Packaging Solutions,80,boxes (capacity),,
+WEM-CMD-01,WEM,Central Material Distribution System,Raw material,Operational,Kestrel Conveyor Systems,12,t/h,,
+GEI-IMM-01,GEI,Injection Moulding Machine,Moulding Hall 1,Operational,Halden Storage Technology,2072,elements/h,8,13.9
+GEI-IMM-02,GEI,Injection Moulding Machine,Moulding Hall 1,Operational,Talvik Packaging Solutions,2549,elements/h,8,11.3
+GEI-IMM-03,GEI,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,2133,elements/h,8,13.5
+GEI-IMM-04,GEI,Injection Moulding Machine,Moulding Hall 1,Operational,Seravo Vision Systems,3972,elements/h,16,14.5
+GEI-CNV-01,GEI,Conveyor System,Material transport,Operational,Seravo Vision Systems,120,boxes/h,,
+GEI-ROB-01,GEI,Industrial Robot,Packaging,Operational,Brannholt Automation,,,,
+GEI-ROB-02,GEI,Industrial Robot,Packaging,Operational,Seravo Vision Systems,,,,
+GEI-QIS-01,GEI,Quality Inspection System,Quality,Operational,Talvik Packaging Solutions,,,,

@@ -1,0 +1,333 @@
+{
+ "flow": [
+  {
+   "input": {
+    "machines": 44,
+    "cavities": 8,
+    "cycleTimeS": 12.0,
+    "availability": 0.92,
+    "scrapRate": 0.015,
+    "boxSize": 800,
+    "stages": [
+     {
+      "key": "conveyor",
+      "name": "Conveyor transport",
+      "designCapacity": 110,
+      "availability": 0.95
+     },
+     {
+      "key": "sorting",
+      "name": "Sorting",
+      "designCapacity": 150,
+      "availability": 0.94
+     },
+     {
+      "key": "packaging",
+      "name": "Buffer & packaging",
+      "designCapacity": 160,
+      "availability": 0.96
+     }
+    ],
+    "bufferCapacity": 120
+   },
+   "expected": {
+    "elementsPerHour": 95694.72,
+    "inputRate": 119.61840000000001,
+    "throughput": 104.5,
+    "bottleneck": "conveyor",
+    "shortfall": 15.118400000000008,
+    "bufferFillHours": 7.937347867499202,
+    "utilisation": {
+     "conveyor": 1.0,
+     "sorting": 0.7411347517730497,
+     "packaging": 0.6803385416666667
+    }
+   }
+  },
+  {
+   "input": {
+    "machines": 32,
+    "cavities": 8,
+    "cycleTimeS": 12.0,
+    "availability": 0.92,
+    "scrapRate": 0.015,
+    "boxSize": 800,
+    "stages": [
+     {
+      "key": "conveyor",
+      "name": "Conveyor transport",
+      "designCapacity": 110,
+      "availability": 0.95
+     },
+     {
+      "key": "sorting",
+      "name": "Sorting",
+      "designCapacity": 150,
+      "availability": 0.94
+     },
+     {
+      "key": "packaging",
+      "name": "Buffer & packaging",
+      "designCapacity": 160,
+      "availability": 0.96
+     }
+    ],
+    "bufferCapacity": 120
+   },
+   "expected": {
+    "elementsPerHour": 69596.16,
+    "inputRate": 86.99520000000001,
+    "throughput": 86.99520000000001,
+    "bottleneck": "moulding",
+    "shortfall": 0.0,
+    "bufferFillHours": null,
+    "utilisation": {
+     "conveyor": 0.8324899521531102,
+     "sorting": 0.6169872340425533,
+     "packaging": 0.5663750000000001
+    }
+   }
+  },
+  {
+   "input": {
+    "machines": 44,
+    "cavities": 8,
+    "cycleTimeS": 12.0,
+    "availability": 0.92,
+    "scrapRate": 0.015,
+    "boxSize": 800,
+    "stages": [
+     {
+      "key": "conveyor",
+      "name": "Conveyor transport",
+      "designCapacity": 160,
+      "availability": 0.95
+     },
+     {
+      "key": "sorting",
+      "name": "Sorting",
+      "designCapacity": 150,
+      "availability": 0.94
+     },
+     {
+      "key": "packaging",
+      "name": "Buffer & packaging",
+      "designCapacity": 160,
+      "availability": 0.96
+     }
+    ],
+    "bufferCapacity": 120
+   },
+   "expected": {
+    "elementsPerHour": 95694.72,
+    "inputRate": 119.61840000000001,
+    "throughput": 119.61840000000001,
+    "bottleneck": "moulding",
+    "shortfall": 0.0,
+    "bufferFillHours": null,
+    "utilisation": {
+     "conveyor": 0.7869631578947369,
+     "sorting": 0.8483574468085107,
+     "packaging": 0.7787656250000001
+    }
+   }
+  },
+  {
+   "input": {
+    "machines": 56,
+    "cavities": 8,
+    "cycleTimeS": 11.0,
+    "availability": 0.92,
+    "scrapRate": 0.015,
+    "boxSize": 800,
+    "stages": [
+     {
+      "key": "conveyor",
+      "name": "Conveyor transport",
+      "designCapacity": 160,
+      "availability": 0.95
+     },
+     {
+      "key": "sorting",
+      "name": "Sorting",
+      "designCapacity": 150,
+      "availability": 0.94
+     },
+     {
+      "key": "packaging",
+      "name": "Buffer & packaging",
+      "designCapacity": 160,
+      "availability": 0.96
+     }
+    ],
+    "bufferCapacity": 200
+   },
+   "expected": {
+    "elementsPerHour": 132865.3963636364,
+    "inputRate": 166.08174545454548,
+    "throughput": 141.0,
+    "bottleneck": "sorting",
+    "shortfall": 25.081745454545484,
+    "bufferFillHours": 7.973926709464897,
+    "utilisation": {
+     "conveyor": 0.9276315789473685,
+     "sorting": 1.0,
+     "packaging": 0.91796875
+    }
+   }
+  },
+  {
+   "input": {
+    "machines": 20,
+    "cavities": 8,
+    "cycleTimeS": 15.0,
+    "availability": 0.92,
+    "scrapRate": 0.015,
+    "boxSize": 800,
+    "stages": [
+     {
+      "key": "conveyor",
+      "name": "Conveyor transport",
+      "designCapacity": 60,
+      "availability": 0.95
+     },
+     {
+      "key": "sorting",
+      "name": "Sorting",
+      "designCapacity": 150,
+      "availability": 0.94
+     },
+     {
+      "key": "packaging",
+      "name": "Buffer & packaging",
+      "designCapacity": 160,
+      "availability": 0.96
+     }
+    ],
+    "bufferCapacity": 50
+   },
+   "expected": {
+    "elementsPerHour": 34798.08,
+    "inputRate": 43.497600000000006,
+    "throughput": 43.497600000000006,
+    "bottleneck": "moulding",
+    "shortfall": 0.0,
+    "bufferFillHours": null,
+    "utilisation": {
+     "conveyor": 0.7631157894736843,
+     "sorting": 0.30849361702127664,
+     "packaging": 0.28318750000000004
+    }
+   }
+  }
+ ],
+ "businessCase": [
+  {
+   "input": {
+    "investment": 1850000,
+    "extra_boxes_per_hour": 15.1184,
+    "operating_hours": 6000,
+    "contribution_per_box": 7.5,
+    "other_savings": 0,
+    "extra_opex": 60000,
+    "lifetime_years": 10,
+    "discount_rate": 0.08
+   },
+   "expected": {
+    "extra_boxes_per_year": 90710.4,
+    "extra_contribution": 680328.0,
+    "net_annual_benefit": 620328.0,
+    "payback_years": 2.9822932384158056,
+    "roi": 2.3531243243243245,
+    "npv": 2312451.374042547
+   }
+  },
+  {
+   "input": {
+    "investment": 1850000,
+    "extra_boxes_per_hour": 15.1184,
+    "operating_hours": 5000,
+    "contribution_per_box": 5.5,
+    "other_savings": 0,
+    "extra_opex": 75000,
+    "lifetime_years": 10,
+    "discount_rate": 0.08
+   },
+   "expected": {
+    "extra_boxes_per_year": 75592.0,
+    "extra_contribution": 415756.0,
+    "net_annual_benefit": 340756.0,
+    "payback_years": 5.42910469661576,
+    "roi": 0.8419243243243243,
+    "npv": 436500.4971776898
+   }
+  },
+  {
+   "input": {
+    "investment": 1850000,
+    "extra_boxes_per_hour": 2.0,
+    "operating_hours": 4000,
+    "contribution_per_box": 5.0,
+    "other_savings": 0,
+    "extra_opex": 60000,
+    "lifetime_years": 10,
+    "discount_rate": 0.08
+   },
+   "expected": {
+    "extra_boxes_per_year": 8000.0,
+    "extra_contribution": 40000.0,
+    "net_annual_benefit": -20000.0,
+    "payback_years": null,
+    "roi": -1.1081081081081081,
+    "npv": -1984201.6279788287
+   }
+  },
+  {
+   "input": {
+    "investment": 1850000,
+    "extra_boxes_per_hour": 30.0,
+    "operating_hours": 6800,
+    "contribution_per_box": 9.0,
+    "other_savings": 0,
+    "extra_opex": 50000,
+    "lifetime_years": 10,
+    "discount_rate": 0.08
+   },
+   "expected": {
+    "extra_boxes_per_year": 204000.0,
+    "extra_contribution": 1836000.0,
+    "net_annual_benefit": 1786000.0,
+    "payback_years": 1.0358342665173572,
+    "roi": 8.654054054054054,
+    "npv": 10134205.378509415
+   }
+  }
+ ],
+ "riskRating": {
+  "1": "Low",
+  "2": "Low",
+  "3": "Low",
+  "4": "Low",
+  "5": "Medium",
+  "6": "Medium",
+  "7": "Medium",
+  "8": "Medium",
+  "9": "Medium",
+  "10": "Medium",
+  "11": "Medium",
+  "12": "High",
+  "13": "High",
+  "14": "High",
+  "15": "High",
+  "16": "High",
+  "17": "High",
+  "18": "High",
+  "19": "High",
+  "20": "Critical",
+  "21": "Critical",
+  "22": "Critical",
+  "23": "Critical",
+  "24": "Critical",
+  "25": "Critical"
+ }
+}

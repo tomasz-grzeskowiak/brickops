@@ -1,0 +1,23 @@
+ProjectKey,Project,ProjectName,SiteKey,Category,Priority,Strategic,Phase,Health,ProjectManager,Sponsor,StartDate,PlannedEndDate,ActualEndDate,Progress,Budget,ForecastAtCompletion
+PRJ-001,PRJ-001 Automated Conveyor Upgrade,Automated Conveyor Upgrade,CEM,Material Handling,High,Yes,Implementation,At Risk,Diego Larsen,Selma Moreau,2026-02-02,2027-03-31,,0.724,1850000.0,1924000.0
+PRJ-002,PRJ-002 Moulding Capacity Expansion,Moulding Capacity Expansion,CEM,Capacity Expansion,High,Yes,Implementation,On Track,Elena Ahmed,Selma Moreau,2025-10-06,2027-04-30,,0.724,6400000.0,6272000.0
+PRJ-003,PRJ-003 Smart Warehouse Integration,Smart Warehouse Integration,NMC,Warehouse,High,Yes,Implementation,On Track,Theo Ahmed,Noah Okafor,2026-05-04,2027-09-30,,0.435,4200000.0,4200000.0
+PRJ-004,PRJ-004 Autonomous Material Transport,Autonomous Material Transport,WEM,Automation,Medium,No,Design,On Track,Kenji Yilmaz,Theo Sato,2026-09-01,2027-12-17,,0.217,2300000.0,2323000.0
+PRJ-005,PRJ-005 Energy Efficiency Optimization,Energy Efficiency Optimization,NMC,Sustainability,Medium,No,Handover,On Track,Sofia Novak,Noah Okafor,2025-11-03,2026-12-18,,0.98,900000.0,855000.0
+PRJ-006,PRJ-006 Packaging Line Modernization,Packaging Line Modernization,NAM,Packaging,High,Yes,Validation,Critical,Tomas Petrov,Jonas Fischer,2026-01-12,2026-11-27,,0.872,3100000.0,3534000.0
+PRJ-007,PRJ-007 Automated Sorting System,Automated Sorting System,APM,Material Handling,High,Yes,Implementation,Delayed,Astrid Novak,Emma Nilsen,2026-06-01,2027-08-31,,0.4,2750000.0,2805000.0
+PRJ-008,PRJ-008 Production Buffer Optimization,Production Buffer Optimization,CEM,Material Handling,Medium,No,Closed,Not applicable,Hannah Schmidt,Selma Moreau,2025-03-03,2025-12-19,2026-01-10,1.0,620000.0,601400.0
+PRJ-009,PRJ-009 Central Material Distribution,Central Material Distribution,APM,Material Handling,Medium,No,Design,On Track,Clara Petrov,Emma Nilsen,2026-08-03,2027-11-30,,0.269,3600000.0,3600000.0
+PRJ-010,PRJ-010 Predictive Maintenance Implementation,Predictive Maintenance Implementation,WEM,Digitalization,Medium,No,Validation,At Risk,Diego Larsen,Theo Sato,2026-03-02,2027-01-29,,0.82,780000.0,842400.0
+PRJ-011,PRJ-011 Quality Inspection Automation,Quality Inspection Automation,NAM,Quality Improvement,High,No,Handover,At Risk,Elena Ahmed,Jonas Fischer,2025-09-01,2026-12-23,,0.968,1450000.0,1493500.0
+PRJ-012,PRJ-012 Manufacturing Data Integration,Manufacturing Data Integration,GEI,Digitalization,High,Yes,Implementation,On Track,Theo Ahmed,Astrid Tanaka,2026-02-16,2027-06-30,,0.6,1250000.0,1250000.0
+PRJ-013,PRJ-013 High-Bay Warehouse Expansion,High-Bay Warehouse Expansion,NAM,Warehouse,Medium,Yes,Planning,On Track,Kenji Yilmaz,Jonas Fischer,2026-11-02,2028-03-31,,0.079,8900000.0,8900000.0
+PRJ-014,PRJ-014 Moulding Line Expansion,Moulding Line Expansion,APM,Capacity Expansion,High,Yes,Implementation,At Risk,Sofia Novak,Emma Nilsen,2026-04-06,2027-10-29,,0.424,5200000.0,5512000.0
+PRJ-015,PRJ-015 Robotic Palletizing Implementation,Robotic Palletizing Implementation,WEM,Automation,Medium,No,Closed,Not applicable,Tomas Petrov,Theo Sato,2025-01-13,2025-10-31,2025-10-23,1.0,1100000.0,1034000.0
+PRJ-016,PRJ-016 Material Waste Reduction,Material Waste Reduction,CEM,Sustainability,Medium,No,Validation,On Track,Astrid Novak,Selma Moreau,2026-04-13,2027-01-29,,0.836,410000.0,377200.0
+PRJ-017,PRJ-017 Factory Digitalization Program,Factory Digitalization Program,GEI,Digitalization,High,Yes,Design,On Track,Hannah Schmidt,Astrid Tanaka,2026-07-01,2028-06-30,,0.225,3950000.0,3950000.0
+PRJ-018,PRJ-018 Automated Buffer Management,Automated Buffer Management,NMC,Automation,Low,No,On Hold,Not applicable,Clara Petrov,Noah Okafor,2026-03-02,2027-04-30,,0.389,1300000.0,1300000.0
+PRJ-019,PRJ-019 Production Line Relocation,Production Line Relocation,WEM,Infrastructure,Low,No,Cancelled,Not applicable,Diego Larsen,Theo Sato,2025-11-03,2026-09-30,2026-04-17,0.504,2100000.0,1067400.0
+PRJ-020,PRJ-020 Sustainable Material Processing,Sustainable Material Processing,GEI,Sustainability,Medium,No,Design,On Track,Elena Ahmed,Astrid Tanaka,2026-10-05,2027-12-17,,0.162,1700000.0,1700000.0
+PRJ-021,PRJ-021 Global Reporting Standardization,Global Reporting Standardization,GEI,Digitalization,High,Yes,Implementation,On Track,Theo Ahmed,Astrid Tanaka,2026-05-04,2027-03-31,,0.671,280000.0,280000.0
+PRJ-022,PRJ-022 Project Documentation Digitalization,Project Documentation Digitalization,GEI,Digitalization,Medium,No,Implementation,At Risk,Kenji Yilmaz,Astrid Tanaka,2026-06-01,2027-02-26,,0.694,190000.0,199500.0

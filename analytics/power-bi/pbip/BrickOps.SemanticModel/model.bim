@@ -1,0 +1,1321 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "DimSite",
+        "description": "One row per manufacturing site (fictional).",
+        "columns": [
+          {
+            "name": "SiteKey",
+            "dataType": "string",
+            "sourceColumn": "SiteKey",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "Site",
+            "dataType": "string",
+            "sourceColumn": "Site",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimSite",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\DimSite.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"SiteKey\", type text}, {\"Site\", type text}, {\"Region\", type text}, {\"Country\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimProject",
+        "description": "One row per project. Budget and FAC are project attributes (not additive over time).",
+        "columns": [
+          {
+            "name": "ProjectKey",
+            "dataType": "string",
+            "sourceColumn": "ProjectKey",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "Project",
+            "dataType": "string",
+            "sourceColumn": "Project",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectName",
+            "dataType": "string",
+            "sourceColumn": "ProjectName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SiteKey",
+            "dataType": "string",
+            "sourceColumn": "SiteKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Priority",
+            "dataType": "string",
+            "sourceColumn": "Priority",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Strategic",
+            "dataType": "string",
+            "sourceColumn": "Strategic",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Phase",
+            "dataType": "string",
+            "sourceColumn": "Phase",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Health",
+            "dataType": "string",
+            "sourceColumn": "Health",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectManager",
+            "dataType": "string",
+            "sourceColumn": "ProjectManager",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sponsor",
+            "dataType": "string",
+            "sourceColumn": "Sponsor",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "StartDate",
+            "dataType": "dateTime",
+            "sourceColumn": "StartDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "PlannedEndDate",
+            "dataType": "dateTime",
+            "sourceColumn": "PlannedEndDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "ActualEndDate",
+            "dataType": "dateTime",
+            "sourceColumn": "ActualEndDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Progress",
+            "dataType": "double",
+            "sourceColumn": "Progress",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Budget",
+            "dataType": "double",
+            "sourceColumn": "Budget",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ForecastAtCompletion",
+            "dataType": "double",
+            "sourceColumn": "ForecastAtCompletion",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimProject",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\DimProject.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"ProjectKey\", type text}, {\"Project\", type text}, {\"ProjectName\", type text}, {\"SiteKey\", type text}, {\"Category\", type text}, {\"Priority\", type text}, {\"Strategic\", type text}, {\"Phase\", type text}, {\"Health\", type text}, {\"ProjectManager\", type text}, {\"Sponsor\", type text}, {\"StartDate\", type date}, {\"PlannedEndDate\", type date}, {\"ActualEndDate\", type date}, {\"Progress\", type number}, {\"Budget\", type number}, {\"ForecastAtCompletion\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimEquipment",
+        "description": "One row per equipment unit or system.",
+        "columns": [
+          {
+            "name": "EquipmentKey",
+            "dataType": "string",
+            "sourceColumn": "EquipmentKey",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "SiteKey",
+            "dataType": "string",
+            "sourceColumn": "SiteKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EquipmentType",
+            "dataType": "string",
+            "sourceColumn": "EquipmentType",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Area",
+            "dataType": "string",
+            "sourceColumn": "Area",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Manufacturer",
+            "dataType": "string",
+            "sourceColumn": "Manufacturer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DesignCapacityPerHour",
+            "dataType": "double",
+            "sourceColumn": "DesignCapacityPerHour",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CapacityUnit",
+            "dataType": "string",
+            "sourceColumn": "CapacityUnit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cavities",
+            "dataType": "int64",
+            "sourceColumn": "Cavities",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CycleTimeS",
+            "dataType": "double",
+            "sourceColumn": "CycleTimeS",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimEquipment",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\DimEquipment.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"EquipmentKey\", type text}, {\"SiteKey\", type text}, {\"EquipmentType\", type text}, {\"Area\", type text}, {\"Status\", type text}, {\"Manufacturer\", type text}, {\"DesignCapacityPerHour\", type number}, {\"CapacityUnit\", type text}, {\"Cavities\", Int64.Type}, {\"CycleTimeS\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactCost",
+        "description": "Grain: one cost transaction.",
+        "columns": [
+          {
+            "name": "TransactionKey",
+            "dataType": "string",
+            "sourceColumn": "TransactionKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectKey",
+            "dataType": "string",
+            "sourceColumn": "ProjectKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "CostCategory",
+            "dataType": "string",
+            "sourceColumn": "CostCategory",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "dataType": "double",
+            "sourceColumn": "Amount",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactCost",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactCost.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"TransactionKey\", type text}, {\"ProjectKey\", type text}, {\"Date\", type date}, {\"CostCategory\", type text}, {\"Amount\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactMilestone",
+        "description": "Grain: one milestone of one project. Status as of the dataset date.",
+        "columns": [
+          {
+            "name": "MilestoneKey",
+            "dataType": "string",
+            "sourceColumn": "MilestoneKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectKey",
+            "dataType": "string",
+            "sourceColumn": "ProjectKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Milestone",
+            "dataType": "string",
+            "sourceColumn": "Milestone",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IsGate",
+            "dataType": "string",
+            "sourceColumn": "IsGate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PlannedDate",
+            "dataType": "dateTime",
+            "sourceColumn": "PlannedDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "ActualDate",
+            "dataType": "dateTime",
+            "sourceColumn": "ActualDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DaysLate",
+            "dataType": "int64",
+            "sourceColumn": "DaysLate",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactMilestone",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactMilestone.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"MilestoneKey\", type text}, {\"ProjectKey\", type text}, {\"Milestone\", type text}, {\"IsGate\", type text}, {\"PlannedDate\", type date}, {\"ActualDate\", type date}, {\"Status\", type text}, {\"DaysLate\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactRisk",
+        "description": "Grain: one risk.",
+        "columns": [
+          {
+            "name": "RiskKey",
+            "dataType": "string",
+            "sourceColumn": "RiskKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectKey",
+            "dataType": "string",
+            "sourceColumn": "ProjectKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Title",
+            "dataType": "string",
+            "sourceColumn": "Title",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Likelihood",
+            "dataType": "int64",
+            "sourceColumn": "Likelihood",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Impact",
+            "dataType": "int64",
+            "sourceColumn": "Impact",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Score",
+            "dataType": "int64",
+            "sourceColumn": "Score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rating",
+            "dataType": "string",
+            "sourceColumn": "Rating",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ResidualScore",
+            "dataType": "int64",
+            "sourceColumn": "ResidualScore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Owner",
+            "dataType": "string",
+            "sourceColumn": "Owner",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IdentifiedDate",
+            "dataType": "dateTime",
+            "sourceColumn": "IdentifiedDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "ClosedDate",
+            "dataType": "dateTime",
+            "sourceColumn": "ClosedDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactRisk",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactRisk.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"RiskKey\", type text}, {\"ProjectKey\", type text}, {\"Title\", type text}, {\"Category\", type text}, {\"Likelihood\", Int64.Type}, {\"Impact\", Int64.Type}, {\"Score\", Int64.Type}, {\"Rating\", type text}, {\"ResidualScore\", Int64.Type}, {\"Status\", type text}, {\"Owner\", type text}, {\"IdentifiedDate\", type date}, {\"ClosedDate\", type date}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactIssue",
+        "description": "Grain: one issue.",
+        "columns": [
+          {
+            "name": "IssueKey",
+            "dataType": "string",
+            "sourceColumn": "IssueKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectKey",
+            "dataType": "string",
+            "sourceColumn": "ProjectKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Title",
+            "dataType": "string",
+            "sourceColumn": "Title",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Severity",
+            "dataType": "string",
+            "sourceColumn": "Severity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RaisedDate",
+            "dataType": "dateTime",
+            "sourceColumn": "RaisedDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "ResolvedDate",
+            "dataType": "dateTime",
+            "sourceColumn": "ResolvedDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactIssue",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactIssue.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"IssueKey\", type text}, {\"ProjectKey\", type text}, {\"Title\", type text}, {\"Severity\", type text}, {\"Status\", type text}, {\"RaisedDate\", type date}, {\"ResolvedDate\", type date}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactChangeRequest",
+        "description": "Grain: one change request.",
+        "columns": [
+          {
+            "name": "ChangeRequestKey",
+            "dataType": "string",
+            "sourceColumn": "ChangeRequestKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProjectKey",
+            "dataType": "string",
+            "sourceColumn": "ProjectKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Type",
+            "dataType": "string",
+            "sourceColumn": "Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Title",
+            "dataType": "string",
+            "sourceColumn": "Title",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CostImpact",
+            "dataType": "double",
+            "sourceColumn": "CostImpact",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ScheduleImpactDays",
+            "dataType": "int64",
+            "sourceColumn": "ScheduleImpactDays",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SubmittedDate",
+            "dataType": "dateTime",
+            "sourceColumn": "SubmittedDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "DecisionDate",
+            "dataType": "dateTime",
+            "sourceColumn": "DecisionDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "ApprovalLeadTimeDays",
+            "dataType": "int64",
+            "sourceColumn": "ApprovalLeadTimeDays",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactChangeRequest",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactChangeRequest.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"ChangeRequestKey\", type text}, {\"ProjectKey\", type text}, {\"Type\", type text}, {\"Title\", type text}, {\"Status\", type text}, {\"CostImpact\", type number}, {\"ScheduleImpactDays\", Int64.Type}, {\"SubmittedDate\", type date}, {\"DecisionDate\", type date}, {\"ApprovalLeadTimeDays\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactEquipmentMonth",
+        "description": "Grain: one equipment unit x one month.",
+        "columns": [
+          {
+            "name": "EquipmentKey",
+            "dataType": "string",
+            "sourceColumn": "EquipmentKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month",
+            "dataType": "dateTime",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "PlannedHours",
+            "dataType": "double",
+            "sourceColumn": "PlannedHours",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "RunHours",
+            "dataType": "double",
+            "sourceColumn": "RunHours",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PlannedDowntimeHours",
+            "dataType": "double",
+            "sourceColumn": "PlannedDowntimeHours",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UnplannedDowntimeHours",
+            "dataType": "double",
+            "sourceColumn": "UnplannedDowntimeHours",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "BlockedHours",
+            "dataType": "double",
+            "sourceColumn": "BlockedHours",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Output",
+            "dataType": "double",
+            "sourceColumn": "Output",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "DesignOutput",
+            "dataType": "double",
+            "sourceColumn": "DesignOutput",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Rejects",
+            "dataType": "double",
+            "sourceColumn": "Rejects",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Unit",
+            "dataType": "string",
+            "sourceColumn": "Unit",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactEquipmentMonth",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactEquipmentMonth.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"EquipmentKey\", type text}, {\"Month\", type date}, {\"PlannedHours\", type number}, {\"RunHours\", type number}, {\"PlannedDowntimeHours\", type number}, {\"UnplannedDowntimeHours\", type number}, {\"BlockedHours\", type number}, {\"Output\", type number}, {\"DesignOutput\", type number}, {\"Rejects\", type number}, {\"Unit\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactProjectSnapshot",
+        "description": "Grain: one project x one weekly snapshot (semi-additive: use the last snapshot in a period).",
+        "columns": [
+          {
+            "name": "Week",
+            "dataType": "string",
+            "sourceColumn": "Week",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SnapshotDate",
+            "dataType": "dateTime",
+            "sourceColumn": "SnapshotDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "ProjectKey",
+            "dataType": "string",
+            "sourceColumn": "ProjectKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ActualCostToDate",
+            "dataType": "double",
+            "sourceColumn": "ActualCostToDate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "MilestonesCompleted",
+            "dataType": "int64",
+            "sourceColumn": "MilestonesCompleted",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "MilestonesOverdue",
+            "dataType": "int64",
+            "sourceColumn": "MilestonesOverdue",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "OpenRisks",
+            "dataType": "int64",
+            "sourceColumn": "OpenRisks",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "OpenCriticalRisks",
+            "dataType": "int64",
+            "sourceColumn": "OpenCriticalRisks",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactProjectSnapshot",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactProjectSnapshot.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    // en-US culture: the CSV files use '.' as decimal separator and ISO dates, whatever the PC locale is",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Week\", type text}, {\"SnapshotDate\", type date}, {\"ProjectKey\", type text}, {\"ActualCostToDate\", type number}, {\"MilestonesCompleted\", Int64.Type}, {\"MilestonesOverdue\", Int64.Type}, {\"OpenRisks\", Int64.Type}, {\"OpenCriticalRisks\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDate",
+        "description": "Calculated date table (marked as date table).",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Date",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "isKey": true,
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Year",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Year]",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Quarter",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Quarter]",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Month Number",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Month Number]",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Month",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Month]",
+            "summarizeBy": "none",
+            "sortByColumn": "Month Start"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Month Start",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Month Start]",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "ISO Week",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[ISO Week]",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": [
+                "ADDCOLUMNS (",
+                "    CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2028, 12, 31 ) ),",
+                "    \"Year\", YEAR ( [Date] ),",
+                "    \"Quarter\", \"Q\" & QUARTER ( [Date] ),",
+                "    \"Month Number\", MONTH ( [Date] ),",
+                "    \"Month\", FORMAT ( [Date], \"mmm yyyy\" ),",
+                "    \"Month Start\", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),",
+                "    \"ISO Week\", WEEKNUM ( [Date], 21 )",
+                ")"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "description": "All BrickOps measures. Definitions match the KPI dictionary.",
+        "columns": [
+          {
+            "name": "Value",
+            "dataType": "string",
+            "isHidden": true,
+            "sourceColumn": "Value"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Value = text], {})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Projects",
+            "expression": "DISTINCTCOUNT ( DimProject[ProjectKey] )",
+            "formatString": "0",
+            "displayFolder": "Portfolio",
+            "description": "Number of projects in the current filter context."
+          },
+          {
+            "name": "Active Projects",
+            "expression": "CALCULATE ( [Projects], NOT DimProject[Phase] IN { \"Closed\", \"Cancelled\", \"On Hold\" } )",
+            "formatString": "0",
+            "displayFolder": "Portfolio",
+            "description": "Projects that are not Closed, Cancelled or On Hold (KPI dictionary)."
+          },
+          {
+            "name": "Projects Needing Attention",
+            "expression": "CALCULATE ( [Projects], DimProject[Health] IN { \"Critical\", \"Delayed\", \"At Risk\" } )",
+            "formatString": "0",
+            "displayFolder": "Portfolio",
+            "description": "Projects with health Critical, Delayed or At Risk."
+          },
+          {
+            "name": "Critical Projects",
+            "expression": "CALCULATE ( [Projects], DimProject[Health] = \"Critical\" )",
+            "formatString": "0",
+            "displayFolder": "Portfolio",
+            "description": "Projects with health Critical."
+          },
+          {
+            "name": "Approved Budget",
+            "expression": "SUM ( DimProject[Budget] )",
+            "formatString": "\u20ac#,0",
+            "displayFolder": "Finance",
+            "description": "Sum of approved project budgets."
+          },
+          {
+            "name": "Forecast at Completion",
+            "expression": "SUM ( DimProject[ForecastAtCompletion] )",
+            "formatString": "\u20ac#,0",
+            "displayFolder": "Finance",
+            "description": "Actual cost + estimate to complete."
+          },
+          {
+            "name": "Actual Cost",
+            "expression": "SUM ( FactCost[Amount] )",
+            "formatString": "\u20ac#,0",
+            "displayFolder": "Finance",
+            "description": "Sum of cost transactions in the filter context (time-aware)."
+          },
+          {
+            "name": "Actual Cost to Date",
+            "expression": "CALCULATE ( [Actual Cost], FILTER ( ALL ( DimDate[Date] ), DimDate[Date] <= MAX ( DimDate[Date] ) ) )",
+            "formatString": "\u20ac#,0",
+            "displayFolder": "Finance",
+            "description": "Cumulative actual cost up to the last date in context."
+          },
+          {
+            "name": "Budget Variance",
+            "expression": "[Approved Budget] - [Forecast at Completion]",
+            "formatString": "\u20ac#,0;-\u20ac#,0",
+            "displayFolder": "Finance",
+            "description": "Approved budget minus FAC. Negative = forecast overrun."
+          },
+          {
+            "name": "Budget Variance %",
+            "expression": "DIVIDE ( [Budget Variance], [Approved Budget] )",
+            "formatString": "0.0%;-0.0%",
+            "displayFolder": "Finance",
+            "description": "Variance relative to budget; blank when budget is 0."
+          },
+          {
+            "name": "Spent %",
+            "expression": "DIVIDE ( CALCULATE ( [Actual Cost], ALL ( DimDate ) ), [Approved Budget] )",
+            "formatString": "0.0%",
+            "displayFolder": "Finance",
+            "description": "Actual cost (all time) / approved budget."
+          },
+          {
+            "name": "Milestones",
+            "expression": "COUNTROWS ( FactMilestone )",
+            "formatString": "0",
+            "displayFolder": "Schedule",
+            "description": "Number of milestones."
+          },
+          {
+            "name": "Milestones Completed",
+            "expression": "CALCULATE ( [Milestones], FactMilestone[Status] = \"Completed\" )",
+            "formatString": "0",
+            "displayFolder": "Schedule",
+            "description": "Milestones with an actual date."
+          },
+          {
+            "name": "Milestones Overdue",
+            "expression": "CALCULATE ( [Milestones], FactMilestone[Status] = \"Overdue\" )",
+            "formatString": "0",
+            "displayFolder": "Schedule",
+            "description": "Planned date passed, not completed."
+          },
+          {
+            "name": "Milestone Completion %",
+            "expression": "DIVIDE ( [Milestones Completed], CALCULATE ( [Milestones], FactMilestone[Status] <> \"Cancelled\" ) )",
+            "formatString": "0.0%",
+            "displayFolder": "Schedule",
+            "description": "Completed / applicable (not cancelled) milestones."
+          },
+          {
+            "name": "On-Time Milestone %",
+            "expression": "DIVIDE ( CALCULATE ( [Milestones Completed], FactMilestone[DaysLate] <= 0 ), [Milestones Completed] )",
+            "formatString": "0.0%",
+            "displayFolder": "Schedule",
+            "description": "Milestones completed on or before the planned date / completed milestones."
+          },
+          {
+            "name": "Average Days Late",
+            "expression": "CALCULATE ( AVERAGE ( FactMilestone[DaysLate] ), FactMilestone[Status] IN { \"Completed\", \"Overdue\" } )",
+            "formatString": "0.0",
+            "displayFolder": "Schedule",
+            "description": "Average delay of completed and overdue milestones (negative = early)."
+          },
+          {
+            "name": "Open Risks",
+            "expression": "CALCULATE ( COUNTROWS ( FactRisk ), FactRisk[Status] <> \"Closed\" )",
+            "formatString": "0",
+            "displayFolder": "Governance",
+            "description": "Risks with status Open or Mitigating."
+          },
+          {
+            "name": "Open Critical Risks",
+            "expression": "CALCULATE ( [Open Risks], FactRisk[Rating] = \"Critical\" )",
+            "formatString": "0",
+            "displayFolder": "Governance",
+            "description": "Open risks with score 20-25."
+          },
+          {
+            "name": "Average Open Risk Score",
+            "expression": "CALCULATE ( AVERAGE ( FactRisk[Score] ), FactRisk[Status] <> \"Closed\" )",
+            "formatString": "0.0",
+            "displayFolder": "Governance",
+            "description": "Mean likelihood x impact of open risks."
+          },
+          {
+            "name": "Open Issues",
+            "expression": "CALCULATE ( COUNTROWS ( FactIssue ), FactIssue[Status] <> \"Resolved\" )",
+            "formatString": "0",
+            "displayFolder": "Governance",
+            "description": "Issues not yet resolved."
+          },
+          {
+            "name": "Change Requests",
+            "expression": "COUNTROWS ( FactChangeRequest )",
+            "formatString": "0",
+            "displayFolder": "Governance",
+            "description": "Number of change requests."
+          },
+          {
+            "name": "Pending Change Requests",
+            "expression": "CALCULATE ( COUNTROWS ( FactChangeRequest ), FactChangeRequest[Status] IN { \"Submitted\", \"Under Review\" } )",
+            "formatString": "0",
+            "displayFolder": "Governance",
+            "description": "Change requests waiting for a decision."
+          },
+          {
+            "name": "Average Approval Lead Time (days)",
+            "expression": "AVERAGE ( FactChangeRequest[ApprovalLeadTimeDays] )",
+            "formatString": "0.0",
+            "displayFolder": "Governance",
+            "description": "Calendar days between submission and decision (decided requests only)."
+          },
+          {
+            "name": "Change Request Cost Impact",
+            "expression": "CALCULATE ( SUM ( FactChangeRequest[CostImpact] ), FactChangeRequest[Status] IN { \"Approved\", \"Implemented\" } )",
+            "formatString": "\u20ac#,0",
+            "displayFolder": "Governance",
+            "description": "Cost impact of approved and implemented change requests."
+          },
+          {
+            "name": "Planned Hours",
+            "expression": "SUM ( FactEquipmentMonth[PlannedHours] )",
+            "formatString": "#,0",
+            "displayFolder": "Equipment",
+            "description": "Planned production hours."
+          },
+          {
+            "name": "Run Hours",
+            "expression": "SUM ( FactEquipmentMonth[RunHours] )",
+            "formatString": "#,0",
+            "displayFolder": "Equipment",
+            "description": "Hours the equipment was running."
+          },
+          {
+            "name": "Availability %",
+            "expression": "DIVIDE ( [Run Hours], [Planned Hours] )",
+            "formatString": "0.0%",
+            "displayFolder": "Equipment",
+            "description": "Run hours / planned hours."
+          },
+          {
+            "name": "Capacity Utilisation %",
+            "expression": "DIVIDE ( SUM ( FactEquipmentMonth[Output] ), SUM ( FactEquipmentMonth[DesignOutput] ) )",
+            "formatString": "0.0%",
+            "displayFolder": "Equipment",
+            "description": "Output / design output. Compare within one equipment type (units differ between types)."
+          },
+          {
+            "name": "Unplanned Downtime Hours",
+            "expression": "SUM ( FactEquipmentMonth[UnplannedDowntimeHours] )",
+            "formatString": "#,0",
+            "displayFolder": "Equipment",
+            "description": "Unplanned stop hours."
+          },
+          {
+            "name": "Blocked Hours",
+            "expression": "SUM ( FactEquipmentMonth[BlockedHours] )",
+            "formatString": "#,0",
+            "displayFolder": "Equipment",
+            "description": "Hours moulding could not unload because transport was full."
+          },
+          {
+            "name": "Reject Rate %",
+            "expression": "DIVIDE ( SUM ( FactEquipmentMonth[Rejects] ), SUM ( FactEquipmentMonth[Output] ) )",
+            "formatString": "0.00%",
+            "displayFolder": "Equipment",
+            "description": "Rejected / produced units."
+          },
+          {
+            "name": "Snapshot Actual Cost",
+            "expression": "VAR d = MAX ( FactProjectSnapshot[SnapshotDate] ) RETURN CALCULATE ( SUM ( FactProjectSnapshot[ActualCostToDate] ), FactProjectSnapshot[SnapshotDate] = d )",
+            "formatString": "\u20ac#,0",
+            "displayFolder": "Trends",
+            "description": "Semi-additive: actual cost to date at the last weekly snapshot in context."
+          },
+          {
+            "name": "Snapshot Open Critical Risks",
+            "expression": "VAR d = MAX ( FactProjectSnapshot[SnapshotDate] ) RETURN CALCULATE ( SUM ( FactProjectSnapshot[OpenCriticalRisks] ), FactProjectSnapshot[SnapshotDate] = d )",
+            "formatString": "0",
+            "displayFolder": "Trends",
+            "description": "Open critical risks at the last weekly snapshot in context."
+          },
+          {
+            "name": "Snapshot Overdue Milestones",
+            "expression": "VAR d = MAX ( FactProjectSnapshot[SnapshotDate] ) RETURN CALCULATE ( SUM ( FactProjectSnapshot[MilestonesOverdue] ), FactProjectSnapshot[SnapshotDate] = d )",
+            "formatString": "0",
+            "displayFolder": "Trends",
+            "description": "Overdue milestones at the last weekly snapshot in context."
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "DimProject_SiteKey_DimSite_SiteKey",
+        "fromTable": "DimProject",
+        "fromColumn": "SiteKey",
+        "toTable": "DimSite",
+        "toColumn": "SiteKey"
+      },
+      {
+        "name": "DimEquipment_SiteKey_DimSite_SiteKey",
+        "fromTable": "DimEquipment",
+        "fromColumn": "SiteKey",
+        "toTable": "DimSite",
+        "toColumn": "SiteKey"
+      },
+      {
+        "name": "FactCost_ProjectKey_DimProject_ProjectKey",
+        "fromTable": "FactCost",
+        "fromColumn": "ProjectKey",
+        "toTable": "DimProject",
+        "toColumn": "ProjectKey"
+      },
+      {
+        "name": "FactMilestone_ProjectKey_DimProject_ProjectKey",
+        "fromTable": "FactMilestone",
+        "fromColumn": "ProjectKey",
+        "toTable": "DimProject",
+        "toColumn": "ProjectKey"
+      },
+      {
+        "name": "FactRisk_ProjectKey_DimProject_ProjectKey",
+        "fromTable": "FactRisk",
+        "fromColumn": "ProjectKey",
+        "toTable": "DimProject",
+        "toColumn": "ProjectKey"
+      },
+      {
+        "name": "FactIssue_ProjectKey_DimProject_ProjectKey",
+        "fromTable": "FactIssue",
+        "fromColumn": "ProjectKey",
+        "toTable": "DimProject",
+        "toColumn": "ProjectKey"
+      },
+      {
+        "name": "FactChangeRequest_ProjectKey_DimProject_ProjectKey",
+        "fromTable": "FactChangeRequest",
+        "fromColumn": "ProjectKey",
+        "toTable": "DimProject",
+        "toColumn": "ProjectKey"
+      },
+      {
+        "name": "FactProjectSnapshot_ProjectKey_DimProject_ProjectKey",
+        "fromTable": "FactProjectSnapshot",
+        "fromColumn": "ProjectKey",
+        "toTable": "DimProject",
+        "toColumn": "ProjectKey"
+      },
+      {
+        "name": "FactEquipmentMonth_EquipmentKey_DimEquipment_EquipmentKey",
+        "fromTable": "FactEquipmentMonth",
+        "fromColumn": "EquipmentKey",
+        "toTable": "DimEquipment",
+        "toColumn": "EquipmentKey"
+      },
+      {
+        "name": "FactCost_Date_DimDate_Date",
+        "fromTable": "FactCost",
+        "fromColumn": "Date",
+        "toTable": "DimDate",
+        "toColumn": "Date"
+      },
+      {
+        "name": "FactEquipmentMonth_Month_DimDate_Date",
+        "fromTable": "FactEquipmentMonth",
+        "fromColumn": "Month",
+        "toTable": "DimDate",
+        "toColumn": "Date"
+      },
+      {
+        "name": "FactProjectSnapshot_SnapshotDate_DimDate_Date",
+        "fromTable": "FactProjectSnapshot",
+        "fromColumn": "SnapshotDate",
+        "toTable": "DimDate",
+        "toColumn": "Date"
+      },
+      {
+        "name": "FactMilestone_PlannedDate_DimDate_Date",
+        "fromTable": "FactMilestone",
+        "fromColumn": "PlannedDate",
+        "toTable": "DimDate",
+        "toColumn": "Date"
+      },
+      {
+        "name": "FactMilestone_ActualDate_DimDate_Date",
+        "fromTable": "FactMilestone",
+        "fromColumn": "ActualDate",
+        "toTable": "DimDate",
+        "toColumn": "Date",
+        "isActive": false
+      },
+      {
+        "name": "FactChangeRequest_SubmittedDate_DimDate_Date",
+        "fromTable": "FactChangeRequest",
+        "fromColumn": "SubmittedDate",
+        "toTable": "DimDate",
+        "toColumn": "Date",
+        "isActive": false
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "description": "Folder with the BrickOps CSV files (analytics/power-bi/data).",
+        "expression": [
+          "\"C:\\BrickOps\\analytics\\power-bi\\data\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"DimSite\", \"DimProject\", \"DimEquipment\", \"FactCost\", \"FactMilestone\", \"FactRisk\", \"FactIssue\", \"FactChangeRequest\", \"FactEquipmentMonth\", \"FactProjectSnapshot\", \"_Measures\"]"
+      }
+    ]
+  }
+}

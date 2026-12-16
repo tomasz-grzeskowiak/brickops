@@ -1,0 +1,74 @@
+{
+  "_note": "Illustrative draft in the format the prompt asks for. It was written for this portfolio example, not captured from a live model run. validate_extraction.py checks it before review.",
+  "meeting": {
+    "project_id": "PRJ-001",
+    "date": "2026-12-08",
+    "attendees": ["Diego Larsen", "Ravi Kaur", "Liam Ricci", "Zofia Kaur", "Diego Olsen"]
+  },
+  "actions": [
+    {
+      "id": null,
+      "title": "Confirm new delivery date for conveyor drive modules in writing and ask about partial delivery",
+      "owner": "Liam Ricci",
+      "due_date": "2026-12-15",
+      "date_source": "by next tue",
+      "source": "Meeting",
+      "confidence": "high"
+    },
+    {
+      "id": null,
+      "title": "Check two January weekend installation windows against the Q1 production plan",
+      "owner": "Diego Olsen",
+      "due_date": "2026-12-18",
+      "date_source": "by 18th",
+      "source": "Meeting",
+      "confidence": "high"
+    },
+    {
+      "id": null,
+      "title": "Write change request for 3-week extension of the installation window",
+      "owner": "Diego Larsen",
+      "due_date": "2026-12-08",
+      "date_source": "today",
+      "source": "Meeting",
+      "confidence": "high"
+    },
+    {
+      "id": null,
+      "title": "Prepare steering committee decision page on the change request",
+      "owner": "Ravi Kaur",
+      "due_date": "2026-12-16",
+      "date_source": "for 16 dec",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Update business case with revised schedule",
+      "owner": null,
+      "due_date": null,
+      "date_source": "was due 9 dec, Liam K",
+      "source": "Meeting",
+      "confidence": "low"
+    }
+  ],
+  "risk_updates": [
+    {"risk_id": "RSK-001", "change": "comment", "comment": "Risk has materialised (ISS-001). Keep open and linked to the issue until the new delivery date is confirmed.", "confidence": "high"},
+    {"risk_id": "RSK-002", "change": "comment", "comment": "Likelihood increases if installation slips to February. Discuss at the steering committee.", "confidence": "medium"},
+    {"risk_id": "RSK-003", "change": "score_down", "comment": "FAT signal simulation completed; interface risk can be reduced.", "confidence": "medium"}
+  ],
+  "issue_updates": [
+    {"issue_id": "ISS-001", "comment": "Supplier: drive modules not before week 2/2027 because of backlog at the supplier's plant."}
+  ],
+  "decisions": [
+    {"title": "No temporary bypass of the old conveyor", "decision": "Rejected: controls change too large for the benefit.", "decided_by": "meeting"},
+    {"title": "Keep RSK-001 open", "decision": "Keep open and link to ISS-001 until the delivery date is confirmed.", "decided_by": "meeting"}
+  ],
+  "change_requests": [
+    {"id": null, "title": "Extend installation window by 3 weeks due to late conveyor modules", "type": "Schedule Change", "cost_impact_eur": 65000, "schedule_impact_days": 21}
+  ],
+  "open_questions": [
+    "Who is 'Liam K' and is the business case update a new action or the existing overdue one?",
+    "Is the 65k estimate approved by finance before the CR is submitted?"
+  ]
+}

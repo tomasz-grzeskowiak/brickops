@@ -1,0 +1,73 @@
+RiskKey,ProjectKey,Title,Category,Likelihood,Impact,Score,Rating,ResidualScore,Status,Owner,IdentifiedDate,ClosedDate
+RSK-001,PRJ-001,Conveyor module delivery delayed by supplier,Supplier,4,5,20,Critical,15,Open,Liam Ricci,2026-11-13,
+RSK-002,PRJ-001,Installation window conflicts with production peak,Schedule,3,4,12,High,6,Open,Diego Olsen,2026-06-01,
+RSK-003,PRJ-001,Interface with existing control systems more complex than expected,Technical,3,3,9,Medium,4,Mitigating,Zofia Kaur,2026-03-02,
+RSK-004,PRJ-001,Production disruption during cut-over,Operational,2,4,8,Medium,3,Mitigating,Zofia Kaur,2026-02-28,
+RSK-005,PRJ-001,Unsafe interaction between people and new automated equipment,Safety,2,5,10,Medium,4,Mitigating,Kai Tanaka,2026-05-20,
+RSK-006,PRJ-001,Currency exposure on imported equipment,Financial,2,3,6,Medium,3,Closed,Oskar Berg,2026-03-09,2026-06-02
+RSK-007,PRJ-002,Increased scrap during ramp-up,Quality,2,4,8,Medium,4,Closed,Kenji Yilmaz,2025-11-08,2026-02-01
+RSK-008,PRJ-002,Design approval takes longer than planned,Schedule,2,4,8,Medium,4,Mitigating,Sara Petrov,2026-04-24,
+RSK-009,PRJ-002,Unsafe interaction between people and new automated equipment,Safety,2,5,10,Medium,5,Closed,Astrid Dubois,2026-03-15,2026-06-05
+RSK-010,PRJ-003,Interface with existing control systems more complex than expected,Technical,3,5,15,High,5,Open,Amara Okafor,2026-10-31,
+RSK-011,PRJ-003,Design approval takes longer than planned,Schedule,3,3,9,Medium,6,Open,Sofia Novak,2026-08-12,
+RSK-012,PRJ-004,Installation window conflicts with production peak,Schedule,2,4,8,Medium,3,Mitigating,Amara Ito,2026-10-04,
+RSK-013,PRJ-004,Key engineer unavailable during commissioning,Resource,3,3,9,Medium,6,Closed,Freja Varga,2026-09-11,2026-12-10
+RSK-014,PRJ-004,Energy consumption higher than assumed,Environmental,3,5,15,High,10,Mitigating,Liam Kaur,2026-11-01,
+RSK-015,PRJ-005,Machine safety documentation incomplete at handover,Regulatory,2,4,8,Medium,4,Closed,Tomas Petrov,2026-04-07,2026-05-26
+RSK-016,PRJ-005,Unsafe interaction between people and new automated equipment,Safety,2,3,6,Medium,3,Mitigating,Clara Petrov,2026-04-20,
+RSK-017,PRJ-006,Key equipment delivery delayed by supplier,Supplier,4,5,20,Critical,8,Open,Zofia Kaur,2026-07-10,
+RSK-018,PRJ-006,New equipment does not reach design capacity,Technical,4,4,16,High,8,Open,Tomas Kristensen,2026-05-08,
+RSK-019,PRJ-006,Equipment prices increase before order,Financial,4,4,16,High,8,Open,Amara Okafor,2026-04-20,
+RSK-020,PRJ-007,Key equipment delivery delayed by supplier,Supplier,2,4,8,Medium,4,Open,Julia Varga,2026-10-17,
+RSK-021,PRJ-007,Currency exposure on imported equipment,Financial,2,3,6,Medium,2,Open,Theo Ahmed,2026-09-30,
+RSK-022,PRJ-007,Key engineer unavailable during commissioning,Resource,2,2,4,Low,1,Open,Diego Olsen,2026-11-05,
+RSK-023,PRJ-007,Increased scrap during ramp-up,Quality,2,3,6,Medium,2,Closed,Amara Ito,2026-08-24,2026-09-25
+RSK-024,PRJ-008,New equipment does not reach design capacity,Technical,4,4,16,High,6,Closed,Theo Ahmed,2025-05-14,2025-08-19
+RSK-025,PRJ-008,Unsafe interaction between people and new automated equipment,Safety,1,4,4,Low,3,Closed,Amara Ito,2025-06-22,2025-08-19
+RSK-026,PRJ-009,Installation window conflicts with production peak,Schedule,3,5,15,High,10,Open,Tomas Petrov,2026-10-29,
+RSK-027,PRJ-009,Unsafe interaction between people and new automated equipment,Safety,2,5,10,Medium,4,Open,Rafael Dubois,2026-10-11,
+RSK-028,PRJ-009,Installation window conflicts with production peak,Schedule,2,3,6,Medium,3,Open,Felix Kristensen,2026-09-01,
+RSK-029,PRJ-010,Key engineer unavailable during commissioning,Resource,3,2,6,Medium,2,Mitigating,Tomas Ricci,2026-08-07,
+RSK-030,PRJ-010,Key engineer unavailable during commissioning,Resource,3,4,12,High,4,Open,Elena Ahmed,2026-06-02,
+RSK-031,PRJ-010,Unsafe interaction between people and new automated equipment,Safety,4,3,12,High,6,Open,Kai Tanaka,2026-04-07,
+RSK-032,PRJ-010,Energy consumption higher than assumed,Environmental,3,4,12,High,6,Closed,Kai Tanaka,2026-03-22,2026-06-16
+RSK-033,PRJ-011,Unsafe interaction between people and new automated equipment,Safety,2,3,6,Medium,2,Closed,Kenji Petrov,2025-11-14,2025-12-24
+RSK-034,PRJ-011,Unsafe interaction between people and new automated equipment,Safety,3,4,12,High,6,Open,Amara Okafor,2026-02-27,
+RSK-035,PRJ-011,Design approval takes longer than planned,Schedule,2,2,4,Low,1,Closed,Julia Varga,2025-10-14,2026-01-23
+RSK-036,PRJ-012,New equipment does not reach design capacity,Technical,3,5,15,High,8,Open,Tomas Kristensen,2026-03-23,
+RSK-037,PRJ-012,Machine safety documentation incomplete at handover,Regulatory,2,2,4,Low,2,Mitigating,Tomas Petrov,2026-07-28,
+RSK-038,PRJ-012,Interface with existing control systems more complex than expected,Technical,2,3,6,Medium,2,Closed,Jonas Costa,2026-08-22,2026-09-26
+RSK-039,PRJ-012,Currency exposure on imported equipment,Financial,2,3,6,Medium,2,Open,Zofia Kaur,2026-05-30,
+RSK-040,PRJ-013,Currency exposure on imported equipment,Financial,3,3,9,Medium,4,Mitigating,Theo Ahmed,2026-11-20,
+RSK-041,PRJ-013,Currency exposure on imported equipment,Financial,2,5,10,Medium,5,Closed,Theo Ahmed,2026-11-16,2026-12-10
+RSK-042,PRJ-013,Key engineer unavailable during commissioning,Resource,4,4,16,High,6,Closed,Jonas Costa,2026-11-15,2026-12-10
+RSK-043,PRJ-013,Currency exposure on imported equipment,Financial,4,4,16,High,6,Open,Hannah Schmidt,2026-11-12,
+RSK-044,PRJ-013,Key equipment delivery delayed by supplier,Supplier,3,4,12,High,4,Mitigating,Diego Larsen,2026-11-13,
+RSK-045,PRJ-014,Equipment prices increase before order,Financial,4,5,20,Critical,10,Open,Sofia Novak,2026-05-11,
+RSK-046,PRJ-014,Key engineer unavailable during commissioning,Resource,3,4,12,High,4,Open,Tomas Kristensen,2026-06-28,
+RSK-047,PRJ-015,Production disruption during cut-over,Operational,3,2,6,Medium,2,Closed,Hannah Schmidt,2025-06-12,2025-08-17
+RSK-048,PRJ-015,Key equipment delivery delayed by supplier,Supplier,2,3,6,Medium,3,Closed,Jonas Costa,2025-04-10,2025-06-09
+RSK-049,PRJ-016,Installation window conflicts with production peak,Schedule,1,4,4,Low,3,Open,Tomas Ricci,2026-06-26,
+RSK-050,PRJ-016,New equipment does not reach design capacity,Technical,2,4,8,Medium,4,Open,Tomas Kristensen,2026-07-20,
+RSK-051,PRJ-016,Equipment prices increase before order,Financial,3,4,12,High,6,Open,Sara Petrov,2026-05-27,
+RSK-052,PRJ-016,Machine safety documentation incomplete at handover,Regulatory,2,2,4,Low,1,Open,Diego Olsen,2026-10-04,
+RSK-053,PRJ-016,Production disruption during cut-over,Operational,1,5,5,Medium,5,Closed,Diego Olsen,2026-10-01,2026-11-08
+RSK-054,PRJ-017,Key equipment delivery delayed by supplier,Supplier,2,3,6,Medium,2,Open,Tomas Petrov,2026-10-31,
+RSK-055,PRJ-017,Key equipment delivery delayed by supplier,Supplier,2,3,6,Medium,2,Closed,Liam Kaur,2026-11-15,2026-12-10
+RSK-056,PRJ-017,Key engineer unavailable during commissioning,Resource,1,5,5,Medium,4,Open,Zofia Kaur,2026-10-27,
+RSK-057,PRJ-017,Unsafe interaction between people and new automated equipment,Safety,4,2,8,Medium,4,Mitigating,Theo Ahmed,2026-09-24,
+RSK-058,PRJ-017,Design approval takes longer than planned,Schedule,4,3,12,High,4,Closed,Diego Olsen,2026-09-24,2026-12-10
+RSK-059,PRJ-018,New equipment does not reach design capacity,Technical,3,4,12,High,8,Mitigating,Tomas Kristensen,2026-04-13,
+RSK-060,PRJ-018,Key equipment delivery delayed by supplier,Supplier,3,3,9,Medium,3,Closed,Sofia Novak,2026-06-12,2026-09-27
+RSK-061,PRJ-018,Key equipment delivery delayed by supplier,Supplier,1,5,5,Medium,4,Closed,Oskar Berg,2026-09-01,2026-11-17
+RSK-062,PRJ-018,Machine safety documentation incomplete at handover,Regulatory,3,5,15,High,8,Open,Julia Varga,2026-03-31,
+RSK-063,PRJ-018,Interface with existing control systems more complex than expected,Technical,4,4,16,High,8,Closed,Diego Larsen,2026-08-25,2026-10-08
+RSK-064,PRJ-020,Production disruption during cut-over,Operational,3,4,12,High,6,Open,Theo Ahmed,2026-11-12,
+RSK-065,PRJ-020,Key engineer unavailable during commissioning,Resource,3,4,12,High,6,Open,Amara Okafor,2026-11-06,
+RSK-066,PRJ-020,Production disruption during cut-over,Operational,2,2,4,Low,2,Open,Kenji Yilmaz,2026-10-26,
+RSK-067,PRJ-021,Currency exposure on imported equipment,Financial,4,4,16,High,6,Open,Tomas Kristensen,2026-11-13,
+RSK-068,PRJ-021,Machine safety documentation incomplete at handover,Regulatory,3,3,9,Medium,6,Closed,Leila Lund,2026-10-08,2026-12-10
+RSK-069,PRJ-021,Energy consumption higher than assumed,Environmental,1,2,2,Low,1,Mitigating,Freja Varga,2026-06-01,
+RSK-070,PRJ-022,Machine safety documentation incomplete at handover,Regulatory,3,4,12,High,4,Open,Clara Petrov,2026-09-07,
+RSK-071,PRJ-022,Increased scrap during ramp-up,Quality,3,2,6,Medium,2,Open,Leila Lund,2026-11-20,
+RSK-072,PRJ-022,Key engineer unavailable during commissioning,Resource,2,3,6,Medium,3,Mitigating,Kenji Petrov,2026-11-15,
