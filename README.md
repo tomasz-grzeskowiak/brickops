@@ -1,15 +1,45 @@
-# BrickOps · Project Support Kit for Manufacturing Projects
+<h1 align="center">BrickOps</h1>
+
+<p align="center"><strong>A project support kit for manufacturing projects: Excel, Power BI, governance, Power Platform designs and an interactive case study, all built on one dataset.</strong></p>
+
+<p align="center">
+  <a href="https://tomasz-grzeskowiak.github.io/brickops/"><img alt="Live site" src="https://img.shields.io/badge/live-case%20study-F2C230?style=flat-square"></a>
+  <a href="https://github.com/tomasz-grzeskowiak/brickops/actions/workflows/deploy-site.yml"><img alt="Deploy" src="https://img.shields.io/github/actions/workflow/status/tomasz-grzeskowiak/brickops/deploy-site.yml?branch=main&style=flat-square&label=lint%20%C2%B7%20test%20%C2%B7%20deploy"></a>
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-dynamic%20arrays%20%C2%B7%20Power%20Query-217346?style=flat-square">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-PBIP%20%C2%B7%20DAX-F2C811?style=flat-square">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-TypeScript%20%C2%B7%20Tailwind-61DAFB?style=flat-square&logo=react&logoColor=white">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://tomasz-grzeskowiak.github.io/brickops/"><img src="docs/images/readme/site-home.webp" alt="BrickOps case study website: the conveyor bottleneck in one card" width="860"></a>
+</p>
 
 BrickOps follows one fictional strategic project from operating data to a steering committee decision. Around it sits the toolkit
 a project assistant in a manufacturing design and implementation department uses every week: an advanced Excel workbook, a Power BI report,
 a weekly status report and template, stage gates, RACI, process maps, SharePoint and Power Platform designs, and an AI-assisted admin workflow with a person in the loop.
 
-**Case study website:** https://tomasz-grzeskowiak.github.io/brickops/
+**Open the case study: [tomasz-grzeskowiak.github.io/brickops](https://tomasz-grzeskowiak.github.io/brickops/)**
 
 > BrickOps is an independent software engineering portfolio project. All organisations, manufacturing scenarios, project records and datasets
 > are fictional and created for demonstration purposes. BrickOps is not affiliated with or endorsed by the LEGO Group.
 
-![Power BI Executive Overview](docs/images/powerbi-executive-overview.png)
+## At a glance
+
+| 22 | 6 | 72 | 20 | 35 | 10 |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| fictional projects | sites | risks | Excel sheets | DAX measures | slides to one decision |
+
+One generator (`data/generator/generate.py`, seed 42) and one calculation module feed every file, so a number reads the same in Excel, Power BI, the deck, the status report and the website.
+
+## A look inside
+
+| | |
+| --- | --- |
+| <img src="docs/images/readme/site-flow-lab.webp" alt="Material Flow Lab"> **Material Flow Lab.** Move the sliders and watch the bottleneck move along the line, with the business case recalculated live. | <img src="docs/images/readme/site-governance.webp" alt="Governance page"> **Governance.** Risk heatmap, a live risk form (the web version of the Power Apps design), stage gates, RACI and the change log. |
+| <img src="docs/images/powerbi-executive-overview.png" alt="Power BI Executive Overview"> **Power BI.** Five pages on a star schema with 35 documented DAX measures. | <img src="web/public/images/excel/dashboard.webp" alt="Excel dashboard"> **Excel.** Structured tables, FILTER, SORTBY, LET and XLOOKUP, What-If tables, Scenario Manager, PivotTables with slicers and Power Query. |
+| <img src="web/public/images/deck/slide-02.webp" alt="Steering committee deck, executive summary"> **Steering committee deck.** Ten slides from the problem to one decision, as PPTX and PDF. | <img src="docs/images/readme/site-mobile.webp" alt="The website on a phone"> **On a phone.** The whole case study works on a small screen. |
 
 ## The case in one paragraph
 
