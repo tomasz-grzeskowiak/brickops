@@ -1,0 +1,17 @@
+ChangeRequestKey,ProjectKey,Type,Title,Status,CostImpact,ScheduleImpactDays,SubmittedDate,DecisionDate,ApprovalLeadTimeDays
+CR-001,PRJ-001,Schedule Change,Extend installation window by 3 weeks due to late conveyor modules,Under Review,65000.0,21,2026-12-03,,
+CR-002,PRJ-001,Technical Change,Add accumulation zone before sorting infeed,Approved,48000.0,0,2026-06-15,2026-06-28,13
+CR-003,PRJ-002,Scope Change,Add 4 machines to phase 2 of the expansion,Rejected,1900000.0,60,2026-04-20,2026-05-06,16
+CR-004,PRJ-002,Schedule Change,Move commissioning of machines 41-44 to January,Approved,0.0,28,2026-09-07,2026-09-24,17
+CR-005,PRJ-006,Budget Change,Additional budget for carton feeder redesign,Submitted,240000.0,35,2026-12-07,,
+CR-006,PRJ-006,Technical Change,Replace carton magazine with servo-driven feeder,Approved,120000.0,14,2026-08-24,2026-09-04,11
+CR-007,PRJ-003,Requirement Change,Include returnable box handling in ASRS scope,Under Review,310000.0,30,2026-11-23,,
+CR-008,PRJ-010,Scope Change,Extend predictive models to conveyor drives,Approved,60000.0,21,2026-07-13,2026-07-22,9
+CR-009,PRJ-011,Schedule Change,Two-week extension for camera recalibration,Implemented,15000.0,14,2026-10-05,2026-10-19,14
+CR-010,PRJ-014,Budget Change,Price increase on moulding machines,Under Review,290000.0,0,2026-11-30,,
+CR-011,PRJ-012,Resource Change,Add one data engineer for 4 months,Approved,72000.0,0,2026-05-25,2026-06-08,14
+CR-012,PRJ-021,Scope Change,Include monthly report template in standard,Approved,12000.0,10,2026-08-10,2026-08-20,10
+CR-013,PRJ-022,Requirement Change,Add confidentiality metadata to all libraries,Returned for Revision,8000.0,7,2026-11-16,2026-11-25,9
+CR-014,PRJ-005,Scope Change,Add compressed air leak detection,Implemented,35000.0,0,2026-04-06,2026-04-25,19
+CR-015,PRJ-016,Scope Change,Extend standard work to regrind handling,Draft,6000.0,0,,,
+CR-016,PRJ-004,Requirement Change,Pilot AMR fleet size from 4 to 6 units,Withdrawn,95000.0,0,2026-10-12,,

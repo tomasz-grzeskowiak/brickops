@@ -1,0 +1,217 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "schedule_v11",
+  "position": {
+    "x": 24,
+    "y": 470,
+    "z": 1100,
+    "width": 1232,
+    "height": 216,
+    "tabOrder": 1100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMilestone"
+                    }
+                  },
+                  "Property": "ProjectKey"
+                }
+              },
+              "queryRef": "FactMilestone.ProjectKey",
+              "nativeQueryRef": "ProjectKey",
+              "displayName": "Project"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMilestone"
+                    }
+                  },
+                  "Property": "Milestone"
+                }
+              },
+              "queryRef": "FactMilestone.Milestone",
+              "nativeQueryRef": "Milestone",
+              "displayName": "Milestone"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMilestone"
+                    }
+                  },
+                  "Property": "IsGate"
+                }
+              },
+              "queryRef": "FactMilestone.IsGate",
+              "nativeQueryRef": "IsGate",
+              "displayName": "Gate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMilestone"
+                    }
+                  },
+                  "Property": "PlannedDate"
+                }
+              },
+              "queryRef": "FactMilestone.PlannedDate",
+              "nativeQueryRef": "PlannedDate",
+              "displayName": "Planned"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMilestone"
+                    }
+                  },
+                  "Property": "Status"
+                }
+              },
+              "queryRef": "FactMilestone.Status",
+              "nativeQueryRef": "Status",
+              "displayName": "Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMilestone"
+                    }
+                  },
+                  "Property": "DaysLate"
+                }
+              },
+              "queryRef": "FactMilestone.DaysLate",
+              "nativeQueryRef": "DaysLate",
+              "displayName": "Days late"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FactMilestone"
+                  }
+                },
+                "Property": "PlannedDate"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Overdue and upcoming milestones'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fStatus",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "FactMilestone"
+              }
+            },
+            "Property": "Status"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "FactMilestone",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "Status"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Overdue'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Upcoming'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

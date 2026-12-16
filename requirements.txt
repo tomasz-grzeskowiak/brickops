@@ -1,0 +1,8 @@
+# Python 3.12+ (tested with 3.14)
+xlsxwriter==3.3.6
+openpyxl==3.1.5
+python-pptx==1.0.2
+python-docx==1.2.0
+Pillow==13.0.0
+# Windows only: Excel, Word and PowerPoint automation (enhance_workbook.py, package_downloads.py, export_pdfs.py)
+pywin32==312; sys_platform == "win32"

@@ -1,0 +1,171 @@
+MilestoneKey,ProjectKey,Milestone,IsGate,PlannedDate,ActualDate,Status,DaysLate
+MS-0001,PRJ-001,Project charter approved,Yes,2026-02-19,2026-02-22,Completed,3
+MS-0002,PRJ-001,Business case approved,Yes,2026-04-02,2026-04-06,Completed,4
+MS-0003,PRJ-001,Detailed design review passed,Yes,2026-06-17,2026-07-12,Completed,25
+MS-0004,PRJ-001,Equipment ordered,No,2026-07-29,2026-08-24,Completed,26
+MS-0005,PRJ-001,Factory acceptance test (FAT) passed,No,2026-10-05,2026-10-27,Completed,22
+MS-0006,PRJ-001,Installation completed,Yes,2026-12-20,,Upcoming,
+MS-0007,PRJ-001,Site acceptance test (SAT) passed,Yes,2027-02-17,,Upcoming,
+MS-0008,PRJ-001,Handover to operations,Yes,2027-03-31,,Upcoming,
+MS-0009,PRJ-002,Project charter approved,Yes,2025-10-29,2025-10-30,Completed,1
+MS-0010,PRJ-002,Business case approved,Yes,2025-12-25,2025-12-23,Completed,-2
+MS-0011,PRJ-002,Detailed design review passed,Yes,2026-04-07,2026-04-10,Completed,3
+MS-0012,PRJ-002,Equipment ordered,No,2026-06-03,2026-06-05,Completed,2
+MS-0013,PRJ-002,Factory acceptance test (FAT) passed,No,2026-09-02,2026-09-07,Completed,5
+MS-0014,PRJ-002,Installation completed,Yes,2026-12-14,,Upcoming,
+MS-0015,PRJ-002,Site acceptance test (SAT) passed,Yes,2027-03-04,,Upcoming,
+MS-0016,PRJ-002,Handover to operations,Yes,2027-04-30,,Upcoming,
+MS-0017,PRJ-003,Project charter approved,Yes,2026-05-25,2026-05-24,Completed,-1
+MS-0018,PRJ-003,Business case approved,Yes,2026-07-15,2026-07-15,Completed,0
+MS-0019,PRJ-003,Detailed design review passed,Yes,2026-10-15,2026-10-15,Completed,0
+MS-0020,PRJ-003,Equipment ordered,No,2026-12-06,2026-12-03,Completed,-3
+MS-0021,PRJ-003,Factory acceptance test (FAT) passed,No,2027-02-26,,Upcoming,
+MS-0022,PRJ-003,Installation completed,Yes,2027-05-30,,Upcoming,
+MS-0023,PRJ-003,Site acceptance test (SAT) passed,Yes,2027-08-10,,Upcoming,
+MS-0024,PRJ-003,Handover to operations,Yes,2027-09-30,,Upcoming,
+MS-0025,PRJ-004,Project charter approved,Yes,2026-09-20,2026-09-17,Completed,-3
+MS-0026,PRJ-004,Business case approved,Yes,2026-11-06,2026-11-04,Completed,-2
+MS-0027,PRJ-004,Detailed design review passed,Yes,2027-01-30,,Upcoming,
+MS-0028,PRJ-004,Equipment ordered,No,2027-03-18,,Upcoming,
+MS-0029,PRJ-004,Factory acceptance test (FAT) passed,No,2027-06-02,,Upcoming,
+MS-0030,PRJ-004,Installation completed,Yes,2027-08-26,,Upcoming,
+MS-0031,PRJ-004,Site acceptance test (SAT) passed,Yes,2027-10-31,,Upcoming,
+MS-0032,PRJ-004,Handover to operations,Yes,2027-12-17,,Upcoming,
+MS-0033,PRJ-005,Project charter approved,Yes,2025-11-19,2025-11-23,Completed,4
+MS-0034,PRJ-005,Business case approved,Yes,2025-12-30,2025-12-31,Completed,1
+MS-0035,PRJ-005,Detailed design review passed,Yes,2026-03-14,2026-03-14,Completed,0
+MS-0036,PRJ-005,Equipment ordered,No,2026-04-24,2026-04-25,Completed,1
+MS-0037,PRJ-005,Factory acceptance test (FAT) passed,No,2026-06-29,2026-07-05,Completed,6
+MS-0038,PRJ-005,Installation completed,Yes,2026-09-11,2026-09-15,Completed,4
+MS-0039,PRJ-005,Site acceptance test (SAT) passed,Yes,2026-11-07,2026-11-07,Completed,0
+MS-0040,PRJ-005,Handover to operations,Yes,2026-12-18,,Upcoming,
+MS-0041,PRJ-006,Project charter approved,Yes,2026-01-25,2026-02-09,Completed,15
+MS-0042,PRJ-006,Business case approved,Yes,2026-02-26,2026-03-09,Completed,11
+MS-0043,PRJ-006,Detailed design review passed,Yes,2026-04-24,2026-06-19,Completed,56
+MS-0044,PRJ-006,Equipment ordered,No,2026-05-26,2026-07-26,Completed,61
+MS-0045,PRJ-006,Factory acceptance test (FAT) passed,No,2026-07-16,2026-09-14,Completed,60
+MS-0046,PRJ-006,Installation completed,Yes,2026-09-11,2026-11-10,Completed,60
+MS-0047,PRJ-006,Site acceptance test (SAT) passed,Yes,2026-10-26,,Overdue,46
+MS-0048,PRJ-006,Handover to operations,Yes,2026-11-27,,Overdue,14
+MS-0049,PRJ-007,Project charter approved,Yes,2026-06-19,2026-06-27,Completed,8
+MS-0050,PRJ-007,Business case approved,Yes,2026-08-04,2026-08-06,Completed,2
+MS-0051,PRJ-007,Detailed design review passed,Yes,2026-10-25,2026-11-16,Completed,22
+MS-0052,PRJ-007,Equipment ordered,No,2026-12-10,,Overdue,1
+MS-0053,PRJ-007,Factory acceptance test (FAT) passed,No,2027-02-20,,Upcoming,
+MS-0054,PRJ-007,Installation completed,Yes,2027-05-14,,Upcoming,
+MS-0055,PRJ-007,Site acceptance test (SAT) passed,Yes,2027-07-16,,Upcoming,
+MS-0056,PRJ-007,Handover to operations,Yes,2027-08-31,,Upcoming,
+MS-0057,PRJ-008,Project charter approved,Yes,2025-03-15,2025-04-09,Completed,25
+MS-0058,PRJ-008,Business case approved,Yes,2025-04-13,2025-05-04,Completed,21
+MS-0059,PRJ-008,Detailed design review passed,Yes,2025-06-04,2025-06-26,Completed,22
+MS-0060,PRJ-008,Equipment ordered,No,2025-07-03,2025-07-28,Completed,25
+MS-0061,PRJ-008,Factory acceptance test (FAT) passed,No,2025-08-19,2025-09-07,Completed,19
+MS-0062,PRJ-008,Installation completed,Yes,2025-10-10,2025-11-01,Completed,22
+MS-0063,PRJ-008,Site acceptance test (SAT) passed,Yes,2025-11-20,2025-12-11,Completed,21
+MS-0064,PRJ-008,Handover to operations,Yes,2025-12-19,2026-01-10,Completed,22
+MS-0065,PRJ-009,Project charter approved,Yes,2026-08-22,2026-08-20,Completed,-2
+MS-0066,PRJ-009,Business case approved,Yes,2026-10-10,2026-10-09,Completed,-1
+MS-0067,PRJ-009,Detailed design review passed,Yes,2027-01-05,,Upcoming,
+MS-0068,PRJ-009,Equipment ordered,No,2027-02-22,,Upcoming,
+MS-0069,PRJ-009,Factory acceptance test (FAT) passed,No,2027-05-11,,Upcoming,
+MS-0070,PRJ-009,Installation completed,Yes,2027-08-06,,Upcoming,
+MS-0071,PRJ-009,Site acceptance test (SAT) passed,Yes,2027-10-13,,Upcoming,
+MS-0072,PRJ-009,Handover to operations,Yes,2027-11-30,,Upcoming,
+MS-0073,PRJ-010,Project charter approved,Yes,2026-03-19,2026-03-23,Completed,4
+MS-0074,PRJ-010,Requirements signed off,Yes,2026-05-01,2026-05-06,Completed,5
+MS-0075,PRJ-010,Solution design approved,Yes,2026-06-27,2026-07-08,Completed,11
+MS-0076,PRJ-010,Pilot site live,No,2026-09-18,2026-09-28,Completed,10
+MS-0077,PRJ-010,Rollout completed,Yes,2026-11-30,2026-12-11,Completed,11
+MS-0078,PRJ-010,Validation and adoption review,Yes,2027-01-06,,Upcoming,
+MS-0079,PRJ-010,Handover to line organisation,Yes,2027-01-29,,Upcoming,
+MS-0080,PRJ-011,Project charter approved,Yes,2025-09-20,2025-09-24,Completed,4
+MS-0081,PRJ-011,Business case approved,Yes,2025-11-07,2025-11-10,Completed,3
+MS-0082,PRJ-011,Detailed design review passed,Yes,2026-02-01,2026-02-04,Completed,3
+MS-0083,PRJ-011,Equipment ordered,No,2026-03-21,2026-03-31,Completed,10
+MS-0084,PRJ-011,Factory acceptance test (FAT) passed,No,2026-06-05,2026-06-13,Completed,8
+MS-0085,PRJ-011,Installation completed,Yes,2026-08-30,2026-09-04,Completed,5
+MS-0086,PRJ-011,Site acceptance test (SAT) passed,Yes,2026-11-05,2026-11-15,Completed,10
+MS-0087,PRJ-011,Handover to operations,Yes,2026-12-23,,Upcoming,
+MS-0088,PRJ-012,Project charter approved,Yes,2026-03-13,2026-03-09,Completed,-4
+MS-0089,PRJ-012,Requirements signed off,Yes,2026-05-17,2026-05-13,Completed,-4
+MS-0090,PRJ-012,Solution design approved,Yes,2026-08-10,2026-08-09,Completed,-1
+MS-0091,PRJ-012,Pilot site live,No,2026-12-12,2026-12-11,Completed,-1
+MS-0092,PRJ-012,Rollout completed,Yes,2027-04-01,,Upcoming,
+MS-0093,PRJ-012,Validation and adoption review,Yes,2027-05-26,,Upcoming,
+MS-0094,PRJ-012,Handover to line organisation,Yes,2027-06-30,,Upcoming,
+MS-0095,PRJ-013,Project charter approved,Yes,2026-11-23,2026-11-20,Completed,-3
+MS-0096,PRJ-013,Business case approved,Yes,2027-01-13,,Upcoming,
+MS-0097,PRJ-013,Detailed design review passed,Yes,2027-04-16,,Upcoming,
+MS-0098,PRJ-013,Equipment ordered,No,2027-06-06,,Upcoming,
+MS-0099,PRJ-013,Factory acceptance test (FAT) passed,No,2027-08-28,,Upcoming,
+MS-0100,PRJ-013,Installation completed,Yes,2027-11-28,,Upcoming,
+MS-0101,PRJ-013,Site acceptance test (SAT) passed,Yes,2028-02-09,,Upcoming,
+MS-0102,PRJ-013,Handover to operations,Yes,2028-03-31,,Upcoming,
+MS-0103,PRJ-014,Project charter approved,Yes,2026-04-29,2026-05-03,Completed,4
+MS-0104,PRJ-014,Business case approved,Yes,2026-06-25,2026-06-28,Completed,3
+MS-0105,PRJ-014,Detailed design review passed,Yes,2026-10-06,2026-10-12,Completed,6
+MS-0106,PRJ-014,Equipment ordered,No,2026-12-02,2026-12-09,Completed,7
+MS-0107,PRJ-014,Factory acceptance test (FAT) passed,No,2027-03-03,,Upcoming,
+MS-0108,PRJ-014,Installation completed,Yes,2027-06-14,,Upcoming,
+MS-0109,PRJ-014,Site acceptance test (SAT) passed,Yes,2027-09-02,,Upcoming,
+MS-0110,PRJ-014,Handover to operations,Yes,2027-10-29,,Upcoming,
+MS-0111,PRJ-015,Project charter approved,Yes,2025-01-25,2025-01-18,Completed,-7
+MS-0112,PRJ-015,Business case approved,Yes,2025-02-23,2025-02-17,Completed,-6
+MS-0113,PRJ-015,Detailed design review passed,Yes,2025-04-16,2025-04-10,Completed,-6
+MS-0114,PRJ-015,Equipment ordered,No,2025-05-15,2025-05-06,Completed,-9
+MS-0115,PRJ-015,Factory acceptance test (FAT) passed,No,2025-07-01,2025-06-22,Completed,-9
+MS-0116,PRJ-015,Installation completed,Yes,2025-08-22,2025-08-17,Completed,-5
+MS-0117,PRJ-015,Site acceptance test (SAT) passed,Yes,2025-10-02,2025-09-24,Completed,-8
+MS-0118,PRJ-015,Handover to operations,Yes,2025-10-31,2025-10-23,Completed,-8
+MS-0119,PRJ-016,Project charter approved,Yes,2026-04-28,2026-04-27,Completed,-1
+MS-0120,PRJ-016,Requirements signed off,Yes,2026-06-04,2026-06-01,Completed,-3
+MS-0121,PRJ-016,Solution design approved,Yes,2026-07-24,2026-07-23,Completed,-1
+MS-0122,PRJ-016,Pilot site live,No,2026-10-05,2026-10-01,Completed,-4
+MS-0123,PRJ-016,Rollout completed,Yes,2026-12-08,2026-12-06,Completed,-2
+MS-0124,PRJ-016,Validation and adoption review,Yes,2027-01-09,,Upcoming,
+MS-0125,PRJ-016,Handover to line organisation,Yes,2027-01-29,,Upcoming,
+MS-0126,PRJ-017,Project charter approved,Yes,2026-08-06,2026-08-02,Completed,-4
+MS-0127,PRJ-017,Requirements signed off,Yes,2026-11-09,2026-11-08,Completed,-1
+MS-0128,PRJ-017,Solution design approved,Yes,2027-03-13,,Upcoming,
+MS-0129,PRJ-017,Pilot site live,No,2027-09-12,,Upcoming,
+MS-0130,PRJ-017,Rollout completed,Yes,2028-02-20,,Upcoming,
+MS-0131,PRJ-017,Validation and adoption review,Yes,2028-05-10,,Upcoming,
+MS-0132,PRJ-017,Handover to line organisation,Yes,2028-06-30,,Upcoming,
+MS-0133,PRJ-018,Project charter approved,Yes,2026-03-19,2026-03-18,Completed,-1
+MS-0134,PRJ-018,Business case approved,Yes,2026-04-30,2026-04-28,Completed,-2
+MS-0135,PRJ-018,Detailed design review passed,Yes,2026-07-16,2026-07-16,Completed,0
+MS-0136,PRJ-018,Equipment ordered,No,2026-08-27,,Upcoming,
+MS-0137,PRJ-018,Factory acceptance test (FAT) passed,No,2026-11-03,,Upcoming,
+MS-0138,PRJ-018,Installation completed,Yes,2027-01-18,,Upcoming,
+MS-0139,PRJ-018,Site acceptance test (SAT) passed,Yes,2027-03-19,,Upcoming,
+MS-0140,PRJ-018,Handover to operations,Yes,2027-04-30,,Upcoming,
+MS-0141,PRJ-019,Project charter approved,Yes,2025-11-16,2025-11-12,Completed,-4
+MS-0142,PRJ-019,Business case approved,Yes,2025-12-19,2025-12-17,Completed,-2
+MS-0143,PRJ-019,Detailed design review passed,Yes,2026-02-17,2026-02-16,Completed,-1
+MS-0144,PRJ-019,Equipment ordered,No,2026-03-22,2026-03-18,Completed,-4
+MS-0145,PRJ-019,Factory acceptance test (FAT) passed,No,2026-05-14,,Cancelled,
+MS-0146,PRJ-019,Installation completed,Yes,2026-07-13,,Cancelled,
+MS-0147,PRJ-019,Site acceptance test (SAT) passed,Yes,2026-08-28,,Cancelled,
+MS-0148,PRJ-019,Handover to operations,Yes,2026-09-30,,Cancelled,
+MS-0149,PRJ-020,Project charter approved,Yes,2026-10-23,2026-10-23,Completed,0
+MS-0150,PRJ-020,Business case approved,Yes,2026-12-05,2026-12-01,Completed,-4
+MS-0151,PRJ-020,Detailed design review passed,Yes,2027-02-22,,Upcoming,
+MS-0152,PRJ-020,Equipment ordered,No,2027-04-07,,Upcoming,
+MS-0153,PRJ-020,Factory acceptance test (FAT) passed,No,2027-06-16,,Upcoming,
+MS-0154,PRJ-020,Installation completed,Yes,2027-09-03,,Upcoming,
+MS-0155,PRJ-020,Site acceptance test (SAT) passed,Yes,2027-11-03,,Upcoming,
+MS-0156,PRJ-020,Handover to operations,Yes,2027-12-17,,Upcoming,
+MS-0157,PRJ-021,Project charter approved,Yes,2026-05-21,2026-05-18,Completed,-3
+MS-0158,PRJ-021,Requirements signed off,Yes,2026-07-03,2026-06-29,Completed,-4
+MS-0159,PRJ-021,Solution design approved,Yes,2026-08-28,2026-08-24,Completed,-4
+MS-0160,PRJ-021,Pilot site live,No,2026-11-19,2026-11-17,Completed,-2
+MS-0161,PRJ-021,Rollout completed,Yes,2027-01-30,,Upcoming,
+MS-0162,PRJ-021,Validation and adoption review,Yes,2027-03-08,,Upcoming,
+MS-0163,PRJ-021,Handover to line organisation,Yes,2027-03-31,,Upcoming,
+MS-0164,PRJ-022,Project charter approved,Yes,2026-06-15,2026-06-17,Completed,2
+MS-0165,PRJ-022,Requirements signed off,Yes,2026-07-20,2026-07-20,Completed,0
+MS-0166,PRJ-022,Solution design approved,Yes,2026-09-03,2026-09-13,Completed,10
+MS-0167,PRJ-022,Pilot site live,No,2026-11-10,2026-11-20,Completed,10
+MS-0168,PRJ-022,Rollout completed,Yes,2027-01-08,,Upcoming,
+MS-0169,PRJ-022,Validation and adoption review,Yes,2027-02-07,,Upcoming,
+MS-0170,PRJ-022,Handover to line organisation,Yes,2027-02-26,,Upcoming,
