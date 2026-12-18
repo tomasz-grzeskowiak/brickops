@@ -49,3 +49,7 @@
 @media screen and (min-width: 45em) {
   .md-typeset .grid.cards > ul { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* The main button in the BrickOps yellow, with dark text in both modes */
+.md-typeset .md-button--primary, .md-typeset .md-button--primary:is(:hover, :focus) { background: #ffce32; border-color: #ffce32; color: #141c26; }
+.md-typeset .md-button { margin: 0 0.4rem 0.4rem 0; }

@@ -8,7 +8,10 @@ hide: [toc]
 BrickOps is a support kit for manufacturing projects: an Excel workbook, a Power BI report, a weekly status report, governance rules and designs for SharePoint and the Power Platform.
 One synthetic dataset feeds all of it, so a number or a status means the same thing everywhere.
 
-This handbook explains how to use the kit, how to run it and how it is built.
+This handbook is the documentation of the BrickOps project. It explains how to use the kit, how to run it and how it is built.
+
+[Open the BrickOps website](https://tomasz-grzeskowiak.github.io/brickops/){ .md-button .md-button--primary }
+[View the code on GitHub](https://github.com/tomasz-grzeskowiak/brickops){ .md-button }
 
 <div class="grid cards" markdown>
 

@@ -1,8 +1,9 @@
 import { Link } from 'react-router'
-import { ArrowRight, Bot, ChartColumn, FileSpreadsheet, Network, Presentation, ShieldCheck } from 'lucide-react'
+import { ArrowRight, BookOpen, Bot, ChartColumn, FileSpreadsheet, Network, Presentation, ShieldCheck } from 'lucide-react'
 import { BrickMark, Card, Eyebrow, SectionHeading } from '../components/ui'
 import { caseStudy, data, flagship, isActive } from '../data'
 import { asset } from '../lib/asset'
+import { HANDBOOK_URL } from '../lib/config'
 import { eur, num, pct } from '../lib/format'
 
 const r = caseStudy.results
@@ -85,6 +86,18 @@ export default function Home() {
             </Link>
           ))}
         </div>
+        <a href={HANDBOOK_URL} className="group mt-4 block">
+          <Card className="flex flex-col gap-4 transition group-hover:border-steel group-hover:shadow-md sm:flex-row sm:items-center">
+            <BookOpen className="shrink-0 text-midnight" size={22} />
+            <div className="flex-1">
+              <h3 className="text-lg font-bold">BrickOps Handbook</h3>
+              <p className="mt-1 text-sm text-steel">
+                The documentation of this project: guides for users, administrators and developers, and a reference generated from the Power BI model.
+              </p>
+            </div>
+            <span className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-eng">Read the handbook <ArrowRight size={14} /></span>
+          </Card>
+        </a>
       </section>
 
       <section className="border-y border-line bg-white">

@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
 import { Callout, Card, Eyebrow, SectionHeading, Table } from '../components/ui'
-import { REPO_URL } from '../lib/config'
+import { HANDBOOK_URL, REPO_URL } from '../lib/config'
 
 const SKILLS: [string, string, string][] = [
   ['Advanced Excel', 'Workbook with structured tables, dynamic arrays (FILTER, SORTBY, LET, XLOOKUP), What-If data tables, Scenario Manager, PivotTables with slicers and Power Query', '/toolkit#excel'],
@@ -69,7 +69,7 @@ export default function About() {
         <Card className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
           <div>
             <h2 className="text-xl font-bold">Source code and documents</h2>
-            <p className="mt-1 text-sm text-steel">Generators, documents, Power BI project and this website are in one repository.</p>
+            <p className="mt-1 text-sm text-steel">Generators, documents, Power BI project and this website are in one repository. The <a className="text-eng underline" href={HANDBOOK_URL}>BrickOps Handbook</a> documents them.</p>
           </div>
           <a href={REPO_URL} className="rounded-lg bg-midnight px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800">View on GitHub</a>
         </Card>
