@@ -1,0 +1,51 @@
+/* Fonts, the same as on the case study website. Licences are next to the files. */
+@font-face { font-family: "Inter"; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0; }
+@font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); font-weight: 600 700; font-display: swap; }
+
+/* BrickOps colours, the same as on the case study website */
+:root {
+  --md-text-font: "Inter";
+  --md-code-font: "JetBrains Mono";
+  --md-primary-fg-color: #141c26;
+  --md-primary-fg-color--light: #1e293b;
+  --md-primary-fg-color--dark: #0b1118;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+}
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #2563eb;
+  --md-accent-fg-color: #1d4ed8;
+  --md-accent-fg-color--transparent: #2563eb1a;
+}
+[data-md-color-scheme="slate"] {
+  --md-hue: 215;
+  --md-typeset-a-color: #8ab4ff;
+  --md-accent-fg-color: #ffce32;
+  --md-accent-fg-color--transparent: #ffce321a;
+}
+
+.md-header { border-bottom: 3px solid #ffce32; }
+.md-tabs { background: #1e293b; }
+.md-tabs__item--active .md-tabs__link { color: #ffce32; }
+.md-typeset h1 { color: var(--md-default-fg-color); font-weight: 700; letter-spacing: -0.02em; }
+.md-typeset h2, .md-typeset h3 { font-weight: 700; letter-spacing: -0.01em; }
+.md-typeset h1, .md-typeset h2, .md-typeset h3, .md-header__title { font-family: "Space Grotesk", var(--md-text-font), sans-serif; }
+
+/* The status line at the top of the Microsoft 365 designs */
+.md-typeset blockquote { border-left-color: #ffce32; color: inherit; }
+
+.md-typeset .generated { margin-top: -0.6rem; color: var(--md-default-fg-color--light); font-size: 0.68rem; }
+
+/* Risk ratings. The word is always there, so colour is never the only signal. */
+.md-typeset .rating { display: inline-block; padding: 0 0.4em; border-radius: 0.2rem; white-space: nowrap; color: #1e293b; }
+.md-typeset .rating.low { background: #dcfce7; }
+.md-typeset .rating.medium { background: #fef3c7; }
+.md-typeset .rating.high { background: #fed7aa; }
+.md-typeset .rating.critical { background: #b91c1c; color: #fff; }
+
+/* Four cards on the home page: two by two */
+@media screen and (min-width: 45em) {
+  .md-typeset .grid.cards > ul { grid-template-columns: repeat(2, 1fr); }
+}

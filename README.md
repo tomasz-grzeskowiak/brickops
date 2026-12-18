@@ -20,7 +20,7 @@ BrickOps follows one fictional strategic project from operating data to a steeri
 a project assistant in a manufacturing design and implementation department uses every week: an advanced Excel workbook, a Power BI report,
 a weekly status report and template, stage gates, RACI, process maps, SharePoint and Power Platform designs, and an AI-assisted admin workflow with a person in the loop.
 
-**Open the case study: [tomasz-grzeskowiak.github.io/brickops](https://tomasz-grzeskowiak.github.io/brickops/)**
+**Open the case study: [tomasz-grzeskowiak.github.io/brickops](https://tomasz-grzeskowiak.github.io/brickops/)** · **Read the handbook: [brickops/docs](https://tomasz-grzeskowiak.github.io/brickops/docs/)**
 
 > BrickOps is an independent software engineering portfolio project. All organisations, manufacturing scenarios, project records and datasets
 > are fictional and created for demonstration purposes. BrickOps is not affiliated with or endorsed by the LEGO Group.
@@ -63,6 +63,7 @@ The full story is in [CASE_STUDY.md](CASE_STUDY.md).
 | SharePoint and Power Platform | [`power-platform/`](power-platform/) | Site and list design, four Power Automate flows, a Power Apps register app with Power Fx. Designed, not deployed |
 | AI workflow | [`ai-workflow/`](ai-workflow/) | Prompt templates, an example meeting, and a validator that checks the AI draft against project data before a person reviews it |
 | Case study website | [`web/`](web/) | React site with the case study, an interactive Material Flow Lab, portfolio and governance views, and downloads |
+| Handbook | [`handbook/`](handbook/) | Documentation as code with MkDocs Material: user, administrator and technical guides, and a reference generated from the Power BI model |
 | Role alignment | [`LEGO_ROLE_ALIGNMENT.md`](LEGO_ROLE_ALIGNMENT.md) | Which deliverable answers which requirement of the student worker role |
 
 ## How it fits together
@@ -79,6 +80,8 @@ flowchart LR
     CSV --> PBI[Power BI project]
     C -. reference results .-> T[TypeScript port + tests]
     T --> WEB
+    PBI --> H[Handbook]
+    W --> H
 ```
 
 Each output is generated from one synthetic dataset, and each calculation comes from one module (`data/generator/calc.py`).
@@ -86,6 +89,7 @@ A KPI or a status therefore means the same thing in Excel, Power BI, the deck, t
 
 - `analytics/excel/verify_workbook.py` compares the values Excel calculated with the Python results, and checks that pivots, slicers, scenarios, data tables and Power Query exist.
 - `web/src/lib/calc.test.ts` checks the TypeScript port against reference results from the Python module.
+- `handbook/reference.py` compares the Power BI model, the report, the CSV files and the KPI dictionary each time the handbook is built.
 - The Power BI model was opened and refreshed in Power BI Desktop 2.154. Its measures were queried and compared with the Excel totals.
 
 ## Rebuild everything
@@ -121,6 +125,24 @@ npm run build      # static site in web/dist (BASE_PATH=/brickops/ for a GitHub 
 Pages: Home · Case study · Material Flow Lab (sliders, animated line, live business case) · Portfolio · Governance (risk heatmap, live risk form, stage gates, RACI, CR log) · Toolkit (downloads and screenshots) · About.
 The site is static and has no tracking. `.github/workflows/deploy-site.yml` lints, tests, builds and publishes it to GitHub Pages on every push to `main` (`dist/404.html` handles client-side routes). `web/vercel.json` is there for a Vercel deploy instead.
 
+## Handbook
+
+<img src="docs/images/readme/handbook-measure.webp" alt="A generated measure page in the BrickOps Handbook, with the DAX formula and what it is built from" width="860">
+
+The [handbook](https://tomasz-grzeskowiak.github.io/brickops/docs/) is written for three readers: project teams, the project management office and developers.
+
+- **Written** guides are in `handbook/pages/`.
+- **Published** pages are the Markdown files in `governance/`, `power-platform/` and other folders. They are converted during the build, not copied.
+- **Generated** pages document 35 DAX measures, 11 tables and five report pages. Each measure links to what it is built from, what uses it and where it is shown.
+
+```powershell
+.\.venv\Scripts\pip install -r handbook\requirements.txt
+.\.venv\Scripts\python -m mkdocs serve -f handbook\mkdocs.yml    # http://127.0.0.1:8000/brickops/docs/
+.\.venv\Scripts\python -m pytest handbook
+```
+
+The deploy workflow builds it with `--strict`, so a broken link or a KPI described in two ways stops the release.
+
 ## Limits, stated plainly
 
 - All data is synthetic. People, sites, suppliers and figures are invented.
@@ -140,6 +162,7 @@ governance/          framework, report builder, reports, gates, RACI, stakeholde
 power-platform/      SharePoint, Power Automate and Power Apps designs
 ai-workflow/         prompts, example, validator
 docs/                KPI dictionary, screenshots
+handbook/            documentation site (MkDocs Material), page generator and tests
 tools/               packaging, PDF export, metadata scrubbing
 web/                 case study website (React, TypeScript, Tailwind, Recharts)
 ```

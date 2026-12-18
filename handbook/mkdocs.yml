@@ -1,0 +1,123 @@
+site_name: BrickOps Handbook
+site_url: https://tomasz-grzeskowiak.github.io/brickops/docs/
+site_description: How to use, run and extend BrickOps, a project support kit for manufacturing projects. Portfolio project with fictional data.
+site_author: Tomasz Grzeskowiak
+copyright: >-
+  Built by Tomasz Grzeskowiak. BrickOps is an independent portfolio project. All organisations, people and figures are fictional.
+  Not affiliated with or endorsed by the LEGO Group.
+repo_url: https://github.com/tomasz-grzeskowiak/brickops
+repo_name: brickops
+edit_uri: blob/main/
+
+docs_dir: pages
+site_dir: site
+hooks: [hooks.py]
+watch: [hooks.py, publish.py, reference.py, ../governance, ../power-platform, ../ai-workflow, ../docs, ../analytics/power-bi, ../CASE_STUDY.md]
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  font: false  # the fonts are in pages/assets/fonts
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/file-eye-outline
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-night, name: Dark mode }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-sunny, name: Light mode }
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+
+extra_css: [assets/handbook.css]
+
+plugins:
+  - search
+  - privacy  # downloads the diagram library at build time, so visitors only talk to this site
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - { name: mermaid, class: mermaid, format: !!python/name:pymdownx.superfences.fence_code_format }
+
+validation:
+  nav: { omitted_files: warn, not_found: warn, absolute_links: warn }
+  links: { not_found: warn, anchors: warn, absolute_links: warn, unrecognized_links: warn }
+
+nav:
+  - Home: index.md
+  - User guide:
+      - user/index.md
+      - Read project health: user/project-health.md
+      - Write the weekly report: user/weekly-report.md
+      - Record and score a risk: user/risks.md
+      - Raise a change request: user/change-requests.md
+      - Turn meeting notes into entries: user/meeting-notes.md
+      - Questions and answers: user/questions.md
+  - Administrator guide:
+      - admin/index.md
+      - Governance framework: admin/governance.md
+      - Process maps: admin/process-maps.md
+      - Change a rule: admin/change-a-rule.md
+      - Microsoft 365 designs:
+          - SharePoint site: admin/sharepoint.md
+          - Power Automate flows: admin/flows.md
+          - Power Apps register: admin/power-apps.md
+  - Technical guide:
+      - tech/index.md
+      - Rebuild the files: tech/rebuild.md
+      - Capacity model: tech/capacity-model.md
+      - Power BI package: tech/power-bi.md
+      - AI workflow: tech/ai-workflow.md
+      - Checks: tech/checks.md
+      - How this handbook is built: tech/handbook.md
+  - Reference:
+      - reference/index.md
+      - KPI dictionary: reference/kpi-dictionary.md
+      - Measures:
+          - reference/measures/index.md
+          - Portfolio: reference/measures/portfolio.md
+          - Finance: reference/measures/finance.md
+          - Schedule: reference/measures/schedule.md
+          - Governance: reference/measures/governance.md
+          - Equipment: reference/measures/equipment.md
+          - Trends: reference/measures/trends.md
+      - Data model: reference/data-model.md
+      - Tables and columns: reference/tables.md
+      - Report pages: reference/report-pages.md
+  - PRJ-001:
+      - prj-001/index.md
+      - Case study: prj-001/case-study.md
+      - Stage gates: prj-001/stage-gates.md
+      - RACI matrix: prj-001/raci.md
+      - Stakeholders: prj-001/stakeholders.md

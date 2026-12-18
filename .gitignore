@@ -28,3 +28,8 @@ web/node_modules/.tmp/
 # OS
 Thumbs.db
 .DS_Store
+
+# Handbook (MkDocs)
+handbook/site/
+.cache/
+.pytest_cache/

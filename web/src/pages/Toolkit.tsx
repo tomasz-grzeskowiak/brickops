@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Download, FileText } from 'lucide-react'
 import { Callout, Card, Eyebrow, SectionHeading } from '../components/ui'
 import { asset } from '../lib/asset'
-import { REPO_URL as REPO } from '../lib/config'
+import { HANDBOOK_URL, REPO_URL as REPO } from '../lib/config'
 
 function Gallery({ items, base }: { items: { file: string; label: string; note: string }[]; base: string }) {
   const [i, setI] = useState(0)
@@ -113,8 +113,8 @@ export default function Toolkit() {
           <DownloadLink file="BrickOps-Weekly-Status-Report-Template.docx" label="Template (.docx)" size="38 KB" />
         </div>
         <p className="mt-4 text-sm text-steel">
-          Also in the repository: stage gates, RACI, stakeholder map, As-Is/To-Be process maps (Mermaid) and the KPI dictionary.{' '}
-          <a className="text-eng underline" href={`${REPO}/tree/main/governance`}>Browse the governance folder</a>.
+          Stage gates, RACI, stakeholder map, As-Is/To-Be process maps and the KPI dictionary are in the{' '}
+          <a className="text-eng underline" href={HANDBOOK_URL}>BrickOps Handbook</a>, with guides for users, administrators and developers.
         </p>
       </Section>
 
