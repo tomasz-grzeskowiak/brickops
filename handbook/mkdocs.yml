@@ -3,7 +3,7 @@ site_url: https://tomasz-grzeskowiak.github.io/brickops/docs/
 site_description: How to use, run and extend BrickOps, a project support kit for manufacturing projects. Portfolio project with fictional data.
 site_author: Tomasz Grzeskowiak
 copyright: >-
-  Built by Tomasz Grzeskowiak. BrickOps is an independent portfolio project. All organisations, people and figures are fictional.
+  Documentation of the <a href="https://tomasz-grzeskowiak.github.io/brickops/">BrickOps</a> project, built by Tomasz Grzeskowiak. BrickOps is an independent portfolio project. All organisations, people and figures are fictional.
   Not affiliated with or endorsed by the LEGO Group.
 repo_url: https://github.com/tomasz-grzeskowiak/brickops
 repo_name: brickops
@@ -121,3 +121,4 @@ nav:
       - Stage gates: prj-001/stage-gates.md
       - RACI matrix: prj-001/raci.md
       - Stakeholders: prj-001/stakeholders.md
+  - BrickOps website: https://tomasz-grzeskowiak.github.io/brickops/
