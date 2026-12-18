@@ -47,7 +47,7 @@ CountRows(Filter(Actions, Owner.Email = User().Email, Status.Value = "Open", 'Du
 // Approval route preview on the change request form
 lblRoute.Text = If(
     Value(txtCost.Text) < 25000 && Value(txtDays.Text) < 10, "Project manager",
-    Value(txtCost.Text) < 100000 || Value(txtDays.Text) < 30, "Sponsor",
+    Value(txtCost.Text) < 100000 && Value(txtDays.Text) < 30, "Sponsor",
     "Steering committee")
 ```
 

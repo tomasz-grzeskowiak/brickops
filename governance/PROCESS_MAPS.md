@@ -68,7 +68,7 @@ flowchart TB
     B --> C[SharePoint list:<br/>status = Submitted]
     C --> D{Approval route<br/>by impact}
     D -- "< €25k, < 10 d" --> E[Project manager]
-    D -- "< €100k or < 30 d" --> F[Sponsor approval<br/>in Teams / Outlook]
+    D -- "< €100k, < 30 d" --> F[Sponsor approval<br/>in Teams / Outlook]
     D -- larger --> G[Steering committee<br/>agenda item]
     E & F & G --> H[Decision recorded<br/>date, approver, rationale]
     H --> I[Forecast and plan updated;<br/>CR visible in dashboard]

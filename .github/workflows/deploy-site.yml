@@ -3,7 +3,17 @@ name: Deploy case study site
 on:
   push:
     branches: [main]
-    paths: ["web/**", "data/output/**", ".github/workflows/deploy-site.yml"]
+    paths:
+      - "web/**"
+      - "handbook/**"
+      - "data/**"
+      - "analytics/power-bi/**"
+      - "governance/*.md"
+      - "power-platform/**"
+      - "ai-workflow/README.md"
+      - "docs/**"
+      - "CASE_STUDY.md"
+      - ".github/workflows/deploy-site.yml"
   workflow_dispatch:
 
 permissions:
@@ -34,6 +44,17 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: /brickops/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: handbook/requirements.txt
+      - name: Handbook, published under /docs/
+        working-directory: .
+        run: |
+          pip install -r handbook/requirements.txt
+          python -m pytest handbook -q
+          python -m mkdocs build --strict -f handbook/mkdocs.yml -d "$PWD/web/dist/docs"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { Menu, X } from 'lucide-react'
+import { HANDBOOK_URL } from '../lib/config'
 import { BrickMark } from './ui'
 
 const NAV = [
@@ -30,7 +31,7 @@ export function Layout() {
             <BrickMark className="h-5 w-7" />
             BrickOps
           </Link>
-          <nav className="hidden gap-1 md:flex" aria-label="Main">
+          <nav className="hidden gap-1 lg:flex" aria-label="Main">
             {NAV.map((n) => (
               <NavLink
                 key={n.to}
@@ -42,18 +43,22 @@ export function Layout() {
                 {n.label}
               </NavLink>
             ))}
+            <a href={HANDBOOK_URL} className="rounded-md px-3 py-1.5 text-sm text-slate-300 transition-colors hover:bg-white/5 hover:text-white">
+              Handbook
+            </a>
           </nav>
-          <button className="rounded p-2 md:hidden" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-label="Menu">
+          <button className="rounded p-2 lg:hidden" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-label="Menu">
             {open ? <X size={20} /> : <Menu size={20} />}
           </button>
         </div>
         {open && (
-          <nav className="border-t border-white/10 px-4 pb-3 md:hidden" aria-label="Main mobile">
+          <nav className="border-t border-white/10 px-4 pb-3 lg:hidden" aria-label="Main mobile">
             {NAV.map((n) => (
               <NavLink key={n.to} to={n.to} onClick={() => setOpen(false)} className={({ isActive }) => `block rounded px-2 py-2 text-sm ${isActive ? 'text-brick' : 'text-slate-200'}`}>
                 {n.label}
               </NavLink>
             ))}
+            <a href={HANDBOOK_URL} className="block rounded px-2 py-2 text-sm text-slate-200">Handbook</a>
           </nav>
         )}
       </header>
