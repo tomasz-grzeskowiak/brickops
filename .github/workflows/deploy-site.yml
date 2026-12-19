@@ -10,7 +10,7 @@ on:
       - "analytics/power-bi/**"
       - "governance/*.md"
       - "power-platform/**"
-      - "ai-workflow/README.md"
+      - "ai-workflow/**"
       - "docs/**"
       - "CASE_STUDY.md"
       - ".github/workflows/deploy-site.yml"
@@ -54,6 +54,7 @@ jobs:
         run: |
           pip install -r handbook/requirements.txt
           python -m pytest handbook -q
+          python -m pytest ai-workflow -q
           python -m mkdocs build --strict -f handbook/mkdocs.yml -d "$PWD/web/dist/docs"
       - uses: actions/upload-pages-artifact@v3
         with:

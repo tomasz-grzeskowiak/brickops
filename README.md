@@ -61,10 +61,10 @@ The full story is in [CASE_STUDY.md](CASE_STUDY.md).
 | Governance pack | [`governance/`](governance/) | Weekly status report (filled and template), framework, stage gates, RACI, stakeholder map, As-Is/To-Be process maps |
 | KPI dictionary | [`docs/KPI_DICTIONARY.md`](docs/KPI_DICTIONARY.md) | Definition, formula and owner of every measure and status rule |
 | SharePoint and Power Platform | [`power-platform/`](power-platform/) | Site and list design, four Power Automate flows, a Power Apps register app with Power Fx. Designed, not deployed |
-| AI workflow | [`ai-workflow/`](ai-workflow/) | Prompt templates, an example meeting, and a validator that checks the AI draft against project data before a person reviews it |
+| AI workflow | [`ai-workflow/`](ai-workflow/) | Real runs of a local model on four meeting notes, scored against answers written beforehand, and a validator that checks each draft before a person reviews it |
 | Case study website | [`web/`](web/) | React site with the case study, an interactive Material Flow Lab, portfolio and governance views, and downloads |
 | Handbook | [`handbook/`](handbook/) | Documentation as code with MkDocs Material: user, administrator and technical guides, and a reference generated from the Power BI model |
-| Role alignment | [`LEGO_ROLE_ALIGNMENT.md`](LEGO_ROLE_ALIGNMENT.md) | Which deliverable answers which requirement of the student worker role |
+| Skills and evidence | [`SKILLS.md`](SKILLS.md) | Each skill with the file, page or test that shows it |
 
 ## How it fits together
 
@@ -89,6 +89,7 @@ A KPI or a status therefore means the same thing in Excel, Power BI, the deck, t
 
 - `analytics/excel/verify_workbook.py` compares the values Excel calculated with the Python results, and checks that pivots, slicers, scenarios, data tables and Power Query exist.
 - `web/src/lib/calc.test.ts` checks the TypeScript port against reference results from the Python module.
+- `ai-workflow/test_validate.py` tests the checks that stand between an AI draft and the registers.
 - `handbook/reference.py` compares the Power BI model, the report, the CSV files and the KPI dictionary each time the handbook is built.
 - The Power BI model was opened and refreshed in Power BI Desktop 2.154. Its measures were queried and compared with the Excel totals.
 
@@ -123,7 +124,7 @@ npm run build      # static site in web/dist (BASE_PATH=/brickops/ for a GitHub 
 ```
 
 Pages: Home · Case study · Material Flow Lab (sliders, animated line, live business case) · Portfolio · Governance (risk heatmap, live risk form, stage gates, RACI, CR log) · Toolkit (downloads and screenshots) · About.
-The site is static and has no tracking. `.github/workflows/deploy-site.yml` lints, tests, builds and publishes it to GitHub Pages on every push to `main` (`dist/404.html` handles client-side routes). `web/vercel.json` is there for a Vercel deploy instead.
+The site is static and has no tracking. `.github/workflows/deploy-site.yml` lints, tests, builds and publishes it to GitHub Pages on every push to `main` (`dist/404.html` handles client-side routes).
 
 ## Handbook
 
@@ -148,7 +149,7 @@ The deploy workflow builds it with `--strict`, so a broken link or a KPI describ
 - All data is synthetic. People, sites, suppliers and figures are invented.
 - The capacity model is a Level 1 steady-state calculation: no variability, breakdowns or shift patterns. It is labelled as simplified wherever it appears.
 - SharePoint, Power Automate and Power Apps are detailed designs, not deployed solutions.
-- The AI example shows the format of the workflow. The JSON draft is illustrative, not a recorded model run.
+- The AI evaluation is small: four fictional meetings, one local model (`qwen3:8b`), one run each.
 
 ## Repository layout
 
@@ -160,7 +161,7 @@ analytics/power-bi/  Power BI project, DAX, Power Query, theme, CSV data
 presentations/       deck builder, PPTX and PDF
 governance/          framework, report builder, reports, gates, RACI, stakeholders, process maps
 power-platform/      SharePoint, Power Automate and Power Apps designs
-ai-workflow/         prompts, example, validator
+ai-workflow/         prompts, recorded model runs, validator, evaluation
 docs/                KPI dictionary, screenshots
 handbook/            documentation site (MkDocs Material), page generator and tests
 tools/               packaging, PDF export, metadata scrubbing

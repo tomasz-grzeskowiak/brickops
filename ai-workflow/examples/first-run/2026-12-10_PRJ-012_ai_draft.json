@@ -1,0 +1,77 @@
+{
+  "_run": {
+    "model": "qwen3:8b",
+    "digest": "500a1f067a9f",
+    "ran_at": "2026-12-19",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192
+    },
+    "edited": false
+  },
+  "meeting": {
+    "project_id": "PRJ-000",
+    "date": "2026-12-10",
+    "attendees": [
+      "Theo Ahmed",
+      "Selma Nilsen",
+      "Ravi Kaur",
+      "Amara Okafor"
+    ]
+  },
+  "actions": [
+    {
+      "id": null,
+      "title": "Conveyor signals: Hall 2 tag list",
+      "owner": "Amara Okafor",
+      "due_date": "2026-12-17",
+      "date_source": "by the 18th",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Update FAT protocol with new signals",
+      "owner": "Selma Nilsen",
+      "due_date": "2026-12-22",
+      "date_source": "by 22nd",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Complete safety documentation checklist",
+      "owner": "Ravi Kaur",
+      "due_date": "2026-12-25",
+      "date_source": "before christmas??",
+      "source": "Meeting",
+      "confidence": "low"
+    }
+  ],
+  "risk_updates": [
+    {
+      "risk_id": "RSK-037",
+      "change": "status",
+      "comment": "Checklist is half done",
+      "confidence": "medium"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "ISS-010",
+      "comment": "Close when commissioning engineer returns on 4 Jan"
+    }
+  ],
+  "decisions": [
+    {
+      "title": "Second data engineer",
+      "decision": "Not needed; CR-011 engineer is sufficient for now",
+      "decided_by": "meeting"
+    }
+  ],
+  "change_requests": [],
+  "open_questions": [
+    "When is the safety documentation checklist expected to be completed?"
+  ]
+}

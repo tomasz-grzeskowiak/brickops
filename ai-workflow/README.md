@@ -16,28 +16,54 @@ flowchart LR
     style H fill:#FEF3C7,stroke:#D97706
 ```
 
+## Results of a real run
+
+`qwen3:8b` ran on a laptop through [Ollama](https://ollama.com), so the notes never left the computer. The drafts in `examples/` are the model's own answers, unedited.
+They were scored against `expected.json`: what a careful project assistant would take from the same notes, written before the model saw them.
+
+| | First run, 3 meetings | Improved prompt, same 3 meetings | Improved prompt, 1 new meeting |
+| --- | :---: | :---: | :---: |
+| Actions found | 10 of 12 | 11 of 12 | 4 of 4 |
+| Right owner | 9 of 12 | 10 of 12 | 3 of 4 |
+| Right due date | 6 of 12 | 8 of 12 | 3 of 4 |
+| Actions nobody asked for | 0 | 2 | 4 |
+
+The sample is small: four fictional meetings, one run each. It shows how this model fails, not how often models fail in general.
+
+**What went wrong, and what was done about it**
+
+* **Dates.** The model put "by friday" on a Tuesday, even after the prompt gave it a calendar. The script now works the date out from the source phrase and blocks the entry if they disagree. It flagged all four wrong dates in the current drafts.
+* **Owners.** "Liam K" is not on the attendee list, and "Moulding" is a department. The prompt forbids both, and the model wrote them anyway. The script flagged both.
+* **Values that are not allowed.** The first run invented a change request type and copied `PRJ-000` from the template. The model's output is now limited to a JSON Schema, so it can no longer return them.
+* **Missing actions.** The current draft for PRJ-001 has no action for writing CR-001. No script can see that from the draft alone, so the reviewer compares the draft with the notes.
+* **Too many actions.** Asked to miss nothing, the model also turned "next sync" into a task. The reviewer deletes these.
+
+That is why a person approves every line. The model saves typing; it does not replace reading the notes.
+
+The new meeting (PRJ-007) was written after the first run and was not used to change the prompt. The check for dates such as "by 8 jan" was added after its results were known.
+
 ## What is here
 
 | File | Purpose |
 | --- | --- |
-| `prompts/meeting-notes-to-register.md` | Prompt with rules (no guessed owners or dates, ISO dates, existing IDs only) and a JSON schema |
+| `prompts/meeting-notes-to-register.md` | Prompt with rules (no guessed owners or dates, ISO dates, existing IDs only) and the output format |
 | `prompts/status-summary-draft.md` | Prompt that drafts the 3–5 sentence steering committee summary from data-model facts |
-| `examples/2026-12-08_PRJ-001_coordination_meeting.md` | Raw notes from a fictional PRJ-001 meeting |
-| `examples/2026-12-08_PRJ-001_ai_draft.json` | Draft in the prompt's output format. It is illustrative and was written for this example, not captured from a model run |
-| `validate_extraction.py` | Checks the draft and writes the review checklist |
-| `examples/2026-12-08_PRJ-001_ai_draft_review.md` | Checklist produced by the script |
+| `run_extraction.py` | Sends the notes to the local model and saves its answer |
+| `validate_extraction.py` | Checks a draft against the project data and writes the review checklist |
+| `evaluate.py`, `expected.json` | Score the drafts and list every mistake, with or without a flag |
+| `test_validate.py` | Tests for the checks. They run before each release |
+| `examples/` | Four raw meeting notes, the current drafts and their checklists. `first-run/` holds the drafts from before the prompt changed |
 
 ```powershell
+ollama pull qwen3:8b                                            # once, about 5 GB
+.\.venv\Scripts\python ai-workflow\run_extraction.py            # optional: ask the model again
 .\.venv\Scripts\python ai-workflow\validate_extraction.py ai-workflow\examples\2026-12-08_PRJ-001_ai_draft.json
+.\.venv\Scripts\python ai-workflow\evaluate.py
 ```
 
-## What the check caught in the example
+Validating and scoring need no model. A new run can differ slightly on other hardware.
 
-* **Missing owner and date.** "Liam K" is not a full name and the due date had passed, so the prompt left both empty and asked a question. The script blocks saving until a person decides.
-* **Duplicates.** The business case update is already an overdue action (ACT-056). The CR is already CR-001.
-  The dataset is a snapshot from 11 Dec, after this meeting's actions were saved, so the check also shows how it catches a second run or a second note-taker.
-* **Medium confidence.** "For 16 Dec" is the meeting date, not a due date. The reviewer set the due date to 14 Dec (decision pages are due two working days before the steering committee), which matches ACT-055.
-* **Risk score reduction.** The model can suggest that RSK-003 goes down. Only the risk owner sets the new likelihood and impact.
+The project data is a snapshot from 11 December, after the first meeting's actions were saved. That is why the checklist also finds duplicates such as ACT-056 and CR-001, as it would for a second note-taker.
 
 ## Rules for using AI tools on project data
 

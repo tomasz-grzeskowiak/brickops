@@ -1,0 +1,91 @@
+{
+  "_run": {
+    "model": "qwen3:8b",
+    "digest": "500a1f067a9f",
+    "ran_at": "2026-12-19",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192
+    },
+    "edited": false
+  },
+  "meeting": {
+    "project_id": "PRJ-006",
+    "date": "2026-12-09",
+    "attendees": [
+      "Tomas Petrov",
+      "Tomas Kristensen",
+      "Amara Okafor",
+      "Zofia Kaur",
+      "Samuel Kaur"
+    ]
+  },
+  "actions": [
+    {
+      "id": null,
+      "title": "Send list of stops from the last 2 weeks",
+      "owner": "Amara Okafor",
+      "due_date": "2026-12-15",
+      "date_source": "by friday",
+      "source": "Meeting",
+      "confidence": "high"
+    },
+    {
+      "id": null,
+      "title": "Check if 240k fits in the contingency",
+      "owner": "Tomas Kristensen",
+      "due_date": "2026-12-16",
+      "date_source": "before steerco on 16 dec",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Tell the shift leads about running line 2 at lower speed over Christmas",
+      "owner": null,
+      "due_date": "2026-12-18",
+      "date_source": "before the 18th",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Chase pilot site data (ISS-005) for 3 machines not logging",
+      "owner": "Samuel Kaur",
+      "due_date": "2026-12-29",
+      "date_source": "end of next week",
+      "source": "Meeting",
+      "confidence": "medium"
+    }
+  ],
+  "risk_updates": [
+    {
+      "risk_id": "RSK-018",
+      "change": "status",
+      "comment": "Capacity stays as it is, no change until the feeder is fixed",
+      "confidence": "high"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "ISS-003",
+      "comment": "Line 2 test on Monday: still below design speed, carton feeder stops again"
+    },
+    {
+      "issue_id": "ISS-005",
+      "comment": "3 machines still not logging. Samuel chases the site, end of next week"
+    }
+  ],
+  "decisions": [
+    {
+      "title": "Run line 2 at lower speed over Christmas to get some output",
+      "decision": "Decided yes, only day shift",
+      "decided_by": "meeting"
+    }
+  ],
+  "change_requests": [],
+  "open_questions": [
+    "Feeder redesign: CR-005 went in on Monday, 240k and 35 days. Not decided yet. Nobody orders anything before that."
+  ]
+}

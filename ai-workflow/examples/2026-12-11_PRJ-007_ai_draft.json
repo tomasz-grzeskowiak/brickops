@@ -1,0 +1,123 @@
+{
+  "_run": {
+    "model": "qwen3:8b",
+    "digest": "500a1f067a9f",
+    "ran_at": "2026-12-19",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192
+    },
+    "edited": false
+  },
+  "meeting": {
+    "project_id": "PRJ-007",
+    "date": "2026-12-11",
+    "attendees": [
+      "Astrid Novak",
+      "Julia Varga",
+      "Diego Olsen",
+      "Tomas Vos"
+    ]
+  },
+  "actions": [
+    {
+      "id": null,
+      "title": "Confirm delivery date for camera gates",
+      "owner": "Julia Varga",
+      "due_date": "2026-12-14",
+      "date_source": "by 8 jan",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Secure shutdown window for production",
+      "owner": "Astrid Novak",
+      "due_date": "2026-12-16",
+      "date_source": "by wed",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Provide 200 sample parts per colour for sorting test",
+      "owner": "Moulding",
+      "due_date": "2026-12-14",
+      "date_source": "by 8 jan",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Send updated test plan to all stakeholders",
+      "owner": "Tomas Vos",
+      "due_date": "2026-12-11",
+      "date_source": "today",
+      "source": "Meeting",
+      "confidence": "high"
+    },
+    {
+      "id": null,
+      "title": "Update RSK-020 status based on supplier confirmation",
+      "owner": "Julia Varga",
+      "due_date": "2026-12-14",
+      "date_source": "by 8 jan",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Update RSK-022 status with backup engineer confirmation",
+      "owner": "Diego Olsen",
+      "due_date": "2026-12-11",
+      "date_source": "today",
+      "source": "Meeting",
+      "confidence": "high"
+    },
+    {
+      "id": null,
+      "title": "Decide on commissioning timeline based on delivery date",
+      "owner": "Astrid Novak",
+      "due_date": "2026-12-16",
+      "date_source": "after julia has the date",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Submit steerco slides earlier than last time",
+      "owner": "null",
+      "due_date": null,
+      "date_source": "try to be earlier",
+      "source": "Meeting",
+      "confidence": "low"
+    }
+  ],
+  "risk_updates": [
+    {
+      "risk_id": "RSK-020",
+      "change": "status",
+      "comment": "Supplier now says end of january, risk is getting worse",
+      "confidence": "medium"
+    },
+    {
+      "risk_id": "RSK-022",
+      "change": "score_down",
+      "comment": "Backup person found, risk can go down",
+      "confidence": "high"
+    }
+  ],
+  "issue_updates": [],
+  "decisions": [
+    {
+      "title": "Test scope",
+      "decision": "Test starts with 4 colours, not 12",
+      "decided_by": "meeting"
+    }
+  ],
+  "change_requests": [],
+  "open_questions": [
+    "What is the exact delivery date for camera gates?"
+  ]
+}
