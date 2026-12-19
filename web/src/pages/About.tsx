@@ -7,7 +7,7 @@ const SKILLS: [string, string, string][] = [
   ['Power BI', 'Star-schema semantic model, 35 documented DAX measures, five report pages, theme and Power Query parameters', '/toolkit#powerbi'],
   ['PowerApps', 'Register app design with Power Fx formulas. The working web version of the risk form is on the Governance page', '/governance'],
   ['SharePoint', 'Project site, document library and list design with permissions and a Power BI connection', '/toolkit#power-platform'],
-  ['AI tools', 'Prompt templates, a validation script and a review checklist for turning meeting notes into register updates', '/toolkit#ai'],
+  ['AI tools', 'Recorded runs of a local model that turns meeting notes into register updates, with a score, a validation script and a review checklist', '/toolkit#ai'],
   ['Process development', 'As-Is/To-Be maps for weekly reporting, change approval and material flow; four Power Automate flows', '/governance'],
   ['Reports and documentation structures', 'Weekly status report and template, stage gates, RACI, stakeholder map, KPI dictionary', '/toolkit#reports'],
   ['Presentations and visual communication', 'Steering committee deck with conclusion titles, one message per chart and a clear decision', '/toolkit#deck'],
@@ -60,7 +60,7 @@ export default function About() {
             <li>Not real company data. Every name, site, figure and supplier is invented.</li>
             <li>Not a simulation of a real plant. The capacity model is a simplified steady-state calculation and is labelled that way.</li>
             <li>Not deployed to Microsoft 365. The SharePoint, Power Automate and Power Apps parts are detailed designs.</li>
-            <li>The AI example shows the format of the workflow. It is not a recorded model run.</li>
+            <li>The AI evaluation is small: four fictional meetings, one local model, one run each.</li>
           </ul>
         </Card>
       </section>

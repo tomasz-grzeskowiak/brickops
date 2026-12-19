@@ -1,0 +1,112 @@
+{
+  "_run": {
+    "model": "qwen3:8b",
+    "digest": "500a1f067a9f",
+    "ran_at": "2026-12-19",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192
+    },
+    "edited": false
+  },
+  "meeting": {
+    "project_id": "PRJ-001",
+    "date": "2026-12-08",
+    "attendees": [
+      "Diego Larsen",
+      "Ravi Kaur",
+      "Liam Ricci",
+      "Zofia Kaur",
+      "Diego Olsen"
+    ]
+  },
+  "actions": [
+    {
+      "id": null,
+      "title": "Confirm delivery date in writing",
+      "owner": "Liam Ricci",
+      "due_date": "2026-12-13",
+      "date_source": "by next tue",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Check January weekends availability with production plan for Q1",
+      "owner": "Diego Olsen",
+      "due_date": "2026-12-18",
+      "date_source": "by the 18th",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": null,
+      "title": "Prepare steerco decision page for 16 dec",
+      "owner": "Ravi Kaur",
+      "due_date": "2026-12-16",
+      "date_source": "for 16 dec",
+      "source": "Meeting",
+      "confidence": "medium"
+    },
+    {
+      "id": "CR-001",
+      "title": "Cost of moving: extra crew weekends + supplier site team rebooking",
+      "owner": "Diego Larsen",
+      "due_date": "2026-12-08",
+      "date_source": "today",
+      "source": "Meeting",
+      "confidence": "high"
+    }
+  ],
+  "risk_updates": [
+    {
+      "risk_id": "RSK-001",
+      "change": "status",
+      "comment": "RSK-001 basically happened. keep it open until new date confirmed",
+      "confidence": "medium"
+    },
+    {
+      "risk_id": "RSK-002",
+      "change": "score_up",
+      "comment": "RSK-002 (install window vs peak) goes up if we slip to Feb",
+      "confidence": "medium"
+    },
+    {
+      "risk_id": "RSK-003",
+      "change": "score_down",
+      "comment": "FAT signals simulation done, interface risk can go down a bit",
+      "confidence": "medium"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "ISS-001",
+      "comment": "supplier mail fri: drive modules for the new loop not before wk 2/2027. liam says backlog at their plant, not our order"
+    }
+  ],
+  "decisions": [
+    {
+      "title": "RSK-001 status",
+      "decision": "keep open, link to issue",
+      "decided_by": "meeting"
+    },
+    {
+      "title": "RSK-002 discussion",
+      "decision": "discuss at steerco",
+      "decided_by": "meeting"
+    }
+  ],
+  "change_requests": [
+    {
+      "id": "CR-001",
+      "title": "Cost of moving: extra crew weekends + supplier site team rebooking",
+      "type": "Cost Change",
+      "cost_impact_eur": 65000,
+      "schedule_impact_days": 21
+    }
+  ],
+  "open_questions": [
+    "business case update still not done (due tomorrow 9 dec, Liam K) – ping him"
+  ]
+}

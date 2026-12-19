@@ -16,5 +16,5 @@ Notes typed during the meeting by Ravi. Fictional people and project.
 - RSK-001 basically happened. keep it open until new date confirmed? decided: keep open, link to issue
 - RSK-002 (install window vs peak) goes up if we slip to Feb, discuss at steerco
 - zofia: FAT signals simulation done, interface risk can go down a bit (RSK-003)
-- business case update still not done (was due 9 dec, Liam K) – ping him
+- business case update still not done (due tomorrow 9 dec, Liam K) – ping him
 - next meeting 15 dec same time

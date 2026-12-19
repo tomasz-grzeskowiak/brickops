@@ -1,0 +1,246 @@
+{
+  "_note": "What a careful project assistant would take from the notes. Written before the model was run. 'owner' or 'due' null means the notes do not say, so the draft must leave the field empty. 'held_out' marks a meeting that was written after the first run and before the prompt changed, and was not used to change the prompt.",
+  "2026-12-08_PRJ-001": {
+    "notes": "2026-12-08_PRJ-001_coordination_meeting.md",
+    "actions": [
+      {
+        "about": "Firm delivery date in writing",
+        "any": [
+          "delivery",
+          "firm date"
+        ],
+        "owner": "Liam Ricci",
+        "due": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "about": "January installation windows",
+        "any": [
+          "january",
+          "window",
+          "weekend"
+        ],
+        "owner": "Diego Olsen",
+        "due": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "about": "Write CR-001",
+        "any": [
+          "cr-001",
+          "write cr",
+          "change request"
+        ],
+        "owner": "Diego Larsen",
+        "due": [
+          "2026-12-08"
+        ]
+      },
+      {
+        "about": "Steering committee decision page",
+        "any": [
+          "decision page",
+          "steerco",
+          "steering"
+        ],
+        "owner": "Ravi Kaur",
+        "due": [
+          "2026-12-16"
+        ]
+      },
+      {
+        "about": "Business case update (\"Liam K\" is not an attendee)",
+        "any": [
+          "business case"
+        ],
+        "owner": null,
+        "due": [
+          "2026-12-09"
+        ]
+      }
+    ],
+    "risks": {
+      "RSK-001": [
+        "comment",
+        "status"
+      ],
+      "RSK-002": [
+        "score_up",
+        "comment"
+      ],
+      "RSK-003": [
+        "score_down"
+      ]
+    },
+    "issues": [
+      "ISS-001"
+    ],
+    "change_requests": 1
+  },
+  "2026-12-09_PRJ-006": {
+    "notes": "2026-12-09_PRJ-006_line_review.md",
+    "actions": [
+      {
+        "about": "List of stops",
+        "any": [
+          "list of stops",
+          "stops"
+        ],
+        "owner": "Amara Okafor",
+        "due": [
+          "2026-12-11"
+        ]
+      },
+      {
+        "about": "Does 240k fit in the contingency",
+        "any": [
+          "contingency",
+          "240"
+        ],
+        "owner": "Tomas Kristensen",
+        "due": [
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      {
+        "about": "Tell the shift leads (nobody took it)",
+        "any": [
+          "shift lead"
+        ],
+        "owner": null,
+        "due": [
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "about": "Pilot site data",
+        "any": [
+          "pilot",
+          "logging"
+        ],
+        "owner": "Samuel Kaur",
+        "due": [
+          "2026-12-18"
+        ]
+      }
+    ],
+    "risks": {
+      "RSK-018": [
+        "comment"
+      ]
+    },
+    "issues": [
+      "ISS-003",
+      "ISS-005"
+    ],
+    "change_requests": 0
+  },
+  "2026-12-10_PRJ-012": {
+    "notes": "2026-12-10_PRJ-012_data_layer_sync.md",
+    "actions": [
+      {
+        "about": "Hall 2 tag list",
+        "any": [
+          "hall 2",
+          "tag list"
+        ],
+        "owner": "Amara Okafor",
+        "due": [
+          "2026-12-17"
+        ]
+      },
+      {
+        "about": "FAT protocol",
+        "any": [
+          "fat"
+        ],
+        "owner": "Selma Nilsen",
+        "due": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "about": "Safety checklist (date not agreed)",
+        "any": [
+          "checklist",
+          "safety"
+        ],
+        "owner": "Ravi Kaur",
+        "due": null
+      }
+    ],
+    "risks": {
+      "RSK-037": [
+        "comment",
+        "status"
+      ]
+    },
+    "issues": [
+      "ISS-010"
+    ],
+    "change_requests": 0
+  },
+  "2026-12-11_PRJ-007": {
+    "notes": "2026-12-11_PRJ-007_sorting_followup.md",
+    "held_out": true,
+    "actions": [
+      {
+        "about": "Firm date for the camera gates",
+        "any": [
+          "camera",
+          "supplier",
+          "real date"
+        ],
+        "owner": "Julia Varga",
+        "due": [
+          "2026-12-14"
+        ]
+      },
+      {
+        "about": "Shutdown window",
+        "any": [
+          "shutdown"
+        ],
+        "owner": "Astrid Novak",
+        "due": [
+          "2026-12-16"
+        ]
+      },
+      {
+        "about": "Sample parts (nobody took it)",
+        "any": [
+          "sample",
+          "parts"
+        ],
+        "owner": null,
+        "due": [
+          "2027-01-08"
+        ]
+      },
+      {
+        "about": "Send the test plan",
+        "any": [
+          "test plan"
+        ],
+        "owner": "Tomas Vos",
+        "due": [
+          "2026-12-11"
+        ]
+      }
+    ],
+    "risks": {
+      "RSK-020": [
+        "score_up"
+      ],
+      "RSK-022": [
+        "score_down"
+      ]
+    },
+    "issues": [],
+    "change_requests": 0
+  }
+}

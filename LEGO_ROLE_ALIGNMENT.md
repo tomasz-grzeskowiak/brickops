@@ -24,7 +24,7 @@ This table maps each requirement in the posting to the part of BrickOps that sho
 | Skill | Evidence |
 | --- | --- |
 | Advanced Excel | Structured tables, dynamic arrays (FILTER, SORTBY, UNIQUE, LET, XLOOKUP), data validation, conditional formatting, What-If data tables, Scenario Manager with a summary report, PivotTables and a PivotChart with slicers, a Power Query query, and a verification script |
-| AI tools | Prompt templates with explicit rules against guessing, a validator that checks AI output against the data, a reviewer checklist, and rules for using AI on project data |
+| AI tools | Prompt templates with explicit rules against guessing, recorded runs of a local model with a score, a validator that checks AI output against the data, a reviewer checklist, and rules for using AI on project data |
 | Power BI | Star schema, calculated date table, 35 DAX measures with descriptions and display folders, Power Query parameters, a custom theme, five report pages; opened, refreshed and checked in Power BI Desktop |
 | PowerApps | Register app design: screens, data sources, Power Fx formulas for risk scoring, approval routing and validation. A working web version of the risk form is on the website's Governance page |
 | SharePoint | Communication site, document library with metadata, versioning and content approval, six lists with columns that match the dataset, permissions, and the Power BI connection |

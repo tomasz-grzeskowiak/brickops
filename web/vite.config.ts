@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
-// BASE_PATH lets the same build run at the domain root (Vercel) or under /brickops/ (GitHub Pages).
+// BASE_PATH lets the same build run at the domain root (local development) or under /brickops/ (GitHub Pages).
 export default defineConfig({
   base: process.env.BASE_PATH ?? '/',
   plugins: [react(), tailwindcss()],

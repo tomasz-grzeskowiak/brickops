@@ -137,7 +137,7 @@ export default function Toolkit() {
       </Section>
 
       <Section id="ai" eyebrow="AI tools, used responsibly" title="Meeting notes to register updates, with a person in the loop"
-        intro="An LLM drafts actions, risk updates and change requests from raw meeting notes, using a prompt that forbids guessed owners and dates. A validation script then checks the draft against the project data. The project assistant approves every line before it is saved.">
+        intro="A local language model (qwen3:8b) drafts actions, risk updates and change requests from raw meeting notes. A validation script then checks the draft against the project data. The project assistant approves every line before it is saved.">
         <div className="grid gap-4 lg:grid-cols-3">
           <Card>
             <div className="font-mono text-xs text-muted">1 · raw notes (excerpt)</div>
@@ -145,25 +145,25 @@ export default function Toolkit() {
 - liam will push for a firm date in writing -> by next tue
 - cost of moving: extra crew weekends ~65k, 3 weeks
 - -> needs CR. diego L writes CR-001 today
-- business case update still not done (was due 9 dec, Liam K)`}</pre>
+- business case update still not done (due tomorrow 9 dec, Liam K)`}</pre>
           </Card>
           <Card>
             <div className="font-mono text-xs text-muted">2 · LLM draft (JSON)</div>
-            <p className="mt-2 text-sm text-steel">5 actions, 3 risk updates, 2 decisions and 1 change request. Every item carries the source phrase and a confidence level. Open questions are listed rather than guessed.</p>
+            <p className="mt-2 text-sm text-steel">4 actions, 3 risk updates, 1 decision and 1 change request, shown as the model returned them. Every action carries its source phrase and a confidence level. The model put “next tue” on a Sunday and left out the task of writing CR-001.</p>
           </Card>
           <Card>
             <div className="font-mono text-xs text-muted">3 · validator → review checklist</div>
             <ul className="mt-2 space-y-1.5 text-sm">
-              <li><span className="font-semibold text-bad">Must fix:</span> action 5 has no owner and no valid due date</li>
-              <li><span className="font-semibold text-warn">Check:</span> action 5 duplicates overdue ACT-056; action 1 looks like ACT-053</li>
+              <li><span className="font-semibold text-bad">Must fix:</span> “next tue” is 15 December, not the 13th; “Liam K” is not a known person</li>
+              <li><span className="font-semibold text-warn">Check:</span> action 4 looks like existing ACT-056</li>
               <li><span className="font-semibold text-warn">Check:</span> RSK-003 score change needs the risk owner</li>
               <li><span className="font-semibold text-eng">Note:</span> the change request matches CR-001. Link it, do not create a duplicate</li>
             </ul>
           </Card>
         </div>
         <p className="mt-4 text-sm text-steel">
-          The example is illustrative: the JSON draft was written to show the format, not captured from a live model run.{' '}
-          <a className="text-eng underline" href={`${REPO}/tree/main/ai-workflow`}>Prompts, example and validator</a>.
+          Over four meetings the model found 15 of 16 actions but got only 11 of 16 due dates right. The script flagged every wrong date. It cannot see a missing action, so a person still compares the draft with the notes.{' '}
+          <a className="text-eng underline" href={`${REPO}/tree/main/ai-workflow`}>Prompts, model runs and scores</a>.
         </p>
       </Section>
     </div>
