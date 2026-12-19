@@ -13,6 +13,14 @@ This handbook is the documentation of the BrickOps project. It explains how to u
 [Open the BrickOps website](https://tomasz-grzeskowiak.github.io/brickops/){ .md-button .md-button--primary }
 [View the code on GitHub](https://github.com/tomasz-grzeskowiak/brickops){ .md-button }
 
+## See it in two minutes
+
+1. **From a chart to its data.** Open the [Executive Overview report page](reference/report-pages.md#executive), choose *Budget Variance %* and follow *Built from* until you reach a column.
+2. **A process, before and after.** Compare the two [material flow diagrams](admin/process-maps.md#3-material-flow-moulding-hall-2-prj-001) and see where the bottleneck goes.
+3. **How the site builds itself.** Read [how this handbook is built](tech/handbook.md) from written, published and generated pages.
+
+## Find your guide
+
 <div class="grid cards" markdown>
 
 - :material-clipboard-text-outline: **User guide**
