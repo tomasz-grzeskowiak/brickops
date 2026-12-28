@@ -168,10 +168,10 @@ tools/               packaging, PDF export, metadata scrubbing
 web/                 case study website (React, TypeScript, Tailwind, Recharts)
 ```
 
-## Author
-
-Tomasz Grześkowiak · [Portfolio](https://tomasz-grzeskowiak.github.io/) ([this project in my portfolio](https://tomasz-grzeskowiak.github.io/#/project/brickops)) · [LinkedIn](https://www.linkedin.com/in/tomasz-grzeskowiak)
-
 ## License
 
 Code under the [MIT License](LICENSE). The dataset is synthetic and may be reused freely.
+
+## Credits
+
+**Author: Tomasz Grześkowiak** · [Portfolio](https://tomasz-grzeskowiak.github.io/) ([this project in my portfolio](https://tomasz-grzeskowiak.github.io/#/project/brickops)) · [LinkedIn](https://www.linkedin.com/in/tomasz-grzeskowiak)<br>Concept, analysis, design and code, with AI support in coding.
